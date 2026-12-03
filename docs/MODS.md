@@ -1,6 +1,6 @@
 # Lista de mods
 
-Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
+Generado con `python -I scripts/modmeta.py mods out.json`. 249 jars.
 
 | modId | versión | loader | archivo |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | aquaculturedelight | 1.2.0 | neo | `aquaculturedelight-1.2.0-neoforge-1.21.1.jar` |
 | architectury | 13.0.12 | neo | `architectury-13.0.12-neoforge.jar` |
 | artifacts | 13.2.5 | neo | `artifacts-neoforge-13.2.5.jar` |
-| athena | 4.0.6 | neo | `athena-neoforge-1.21.1-4.0.6.jar` |
+| athena | 4.0.2 | neo | `athena-neoforge-1.21-4.0.2.jar` |
 | mr_ati_structuresvanillaedition | 1.4.5 | neo | `ATi Structures Vanilla V1.4.7.jar` |
 | auroras | 1.6.2 | neo | `Auroras-1.21-1.6.2.jar` |
 | badoptimizations | 3.0.1 | neo | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` |
@@ -43,13 +43,12 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | wands | 3.3.2 | neo | `BuildingWands_3.3.2_release_neoforge_1.21.1.jar` |
 | c2me | 0.4.0-alpha.0.124+1.21.1 | neo | `c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar` |
 | carryon | 2.2.6 | neo | `carryon-neoforge-1.21.1-2.2.6.13.jar` |
-| celestial | 2.0 | neo | `celestial_1.21_neoforge-2.0.jar` |
+| celestial | 2.0 | FABRIC | `celestial_1.21_fabric-2.0.jar` |
 | chefsdelight | 1.0.5 | neo | `chefsdelight-1.0.5-neoforge-1.21.1.jar` |
 | chipped | 4.0.2 | neo | `chipped-neoforge-1.21.1-4.0.2.jar` |
 | chunksending | 2.8 | neo | `chunksending-1.21-2.8.jar` |
 | chunksfadein | 3.0.26-1.21 | neo | `chunksfadein-neoforge-3.0.26-1.21.jar` |
 | chunky | 1.4.23 | neo | `Chunky-NeoForge-1.4.23.jar` |
-| citresewn | 1.2.2+1.21 | FABRIC | `citresewn-1.2.2+1.21.jar` |
 | cloth_config | 15.0.140 | neo | `cloth-config-15.0.140-neoforge.jar` |
 | clumps | 19.0.0.1 | neo | `Clumps-neoforge-1.21.1-19.0.0.1.jar` |
 | collective | 8.88 | neo | `collective-1.21.1-8.88.jar` |
@@ -72,7 +71,6 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | diagonalfences | 21.1.1 | neo | `DiagonalFences-v21.1.1-1.21.1-NeoForge.jar` |
 | diagonalwalls | 21.1.2 | neo | `DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar` |
 | disenchanting_table | 5.0.2 | neo | `disenchanting_table-merged-1.21.1-5.0.2.jar` |
-| do_a_barrel_roll | 3.7.3 | neo | `do_a_barrel_roll-neoforge-3.7.3+1.21.jar` |
 | doubledoors | 7.5 | neo | `doubledoors-1.21.1-7.5.jar` |
 | dtbop | ${file.jarVersion} | neo | `dtbop-3.4.0.jar` |
 | dtterralith | 1.3.0 | neo | `dtterralith-1.3.0.jar` |
@@ -127,7 +125,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | ivp | 1.2.0 | neo | `improved-village-placement-1.2.0-neoforge-21.1.jar` |
 | incendium | 5.4.3 | neo | `Incendium_1.21.x_v5.4.4.jar` |
 | inventorysorter | 24.0.24 | neo | `inventorysorter-1.21.1-24.0.24.jar` |
-| iris | 1.8.14-beta.1+mc1.21.1 | neo | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` |
+| iris | 1.8.12-snapshot+mc1.21.1-local | neo | `iris-neoforge-1.8.12+mc1.21.1.jar` |
 | irons_lib | 1.21.1-2.4.0 | neo | `irons_lib-1.21.1-2.4.0.jar` |
 | irons_spellbooks | 1.21.1-3.16.4 | neo | `irons_spellbooks-1.21.1-3.16.4.jar` |
 | jade | 15.10.6+neoforge | neo | `Jade-1.21.1-NeoForge-15.10.6.jar` |
@@ -163,7 +161,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | nerb | 0.6.2+1.21.1 | neo | `nerb-neoforge-0.6.2+1.21.1.jar` |
 | new_slab_variants | 3.0.1 | neo | `new_slab_variants-merged-1.21.1-3.0.1.jar` |
 | noisium | 2.7.0+mc1.21-1.21.1 | neo | `noisium-neoforge-2.7.0+mc1.21-1.21.1.jar` |
-| oceansdelight | 1.0.4 | neo | `oceansdelight-neoforge-1.0.4-1.21.1.jar` |
+| oceansdelight | 1.0.3 | neo | `oceansdelight-neoforge-1.0.3-1.21.jar` |
 | octolib | 0.6.3.3 | neo | `OctoLib-NEOFORGE-0.6.3.3+1.21.jar` |
 | ohthetreesyoullgrow | 5.3.6 | neo | `Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar` |
 | overflowingbars | 21.1.1 | neo | `OverflowingBars-v21.1.1-1.21.1-NeoForge.jar` |
@@ -176,7 +174,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | pingwheel | 1.12.1 | neo | `Ping-Wheel-1.12.1-neoforge-1.21.1.jar` |
 | placebo | 9.9.4 | neo | `Placebo-1.21.1-9.9.4.jar` |
 | playeranimator | 2.0.4+1.21.1 | neo | `player-animation-lib-forge-2.0.4+1.21.1.jar` |
-| polymorph | 1.2.0+1.21.1 | neo | `polymorph-neoforge-1.2.0+1.21.1.jar` |
+| polymorph | 1.1.0+1.21.1 | neo | `polymorph-neoforge-1.1.0+1.21.1.jar` |
 | presencefootsteps | 1.21.1-1.12.0-beta.1 | neo | `PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar` |
 | prickle | 21.1.11 | neo | `prickle-neoforge-1.21.1-21.1.11.jar` |
 | puzzleslib | 21.1.66 | neo | `puzzleslib-v21.1.66-mc1.21.1+neoforge.jar` |
@@ -231,7 +229,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | twilightforest | 4.8.3345 | neo | `twilightforest-1.21.1-4.8.3345-universal.jar` |
 | txnilib | 1.0.24 | neo | `txnilib-neoforge-1.0.24-1.21.1.jar` |
 | untitledduckmod | 1.7.1 | neo | `untitledduckmod-1.7.1-neoforge-1.21.1.jar` |
-| vanilladelight | 1.21.1-1.0.6 | neo | `vanilladelight-1.21.1-1.0.6.jar` |
+| vanilladelight | 1.21.1-1.0.5 | neo | `vanilladelight-1.21.1-1.0.5.jar` |
 | variantsandventures | 1.0.30 | neo | `variantsandventures-neoforge-1.0.30+mc1.21.1.jar` |
 | veinmining | 5.0.0-beta.2+1.21 | neo | `veinmining-neoforge-5.0.0-beta.2+1.21.jar` |
 | visuality | 3.0.0 | neo | `visuality-forge-3.0.0.jar` |

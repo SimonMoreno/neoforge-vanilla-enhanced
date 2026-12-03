@@ -28,6 +28,7 @@ progresión RPG.
 | RuOK | Optimizador "todo en uno" opaco que se superpone a ModernFix y Sodium. |
 | FastAsyncWorldSave, SmoothChunk | C2ME ya hace E/S de chunks asíncrona; tres sistemas sobre el guardado son riesgo de corrupción. |
 | Sleep Anytime | Rompe la tensión de las lunas de sangre (Enhanced Celestials). |
+| Do a Barrel Roll | Su `config_sync` por red falla al codificarse y desconecta al entrar al mundo. |
 | ConnectorExtras | Solo servía de puente para mods de Fabric que ya no están. |
 | Twigs (Fabric) | Reemplazado por su build nativa de NeoForge. Celestial se queda en Fabric: la build "NeoForge" 2.0 de Modrinth crashea (accessor con nombres intermediary de Fabric). |
 
@@ -57,6 +58,9 @@ y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
 | Lili's Lucky Lures 1.1.3 | | 1.1.6 exige Let's Do Foundation |
 | Monolib 2.1.0 | | 4.x es un cambio mayor de API para Disenchanting Table y New Slab Variants |
 | Polymorph 1.1.0 | | 1.2.0 exige JEI >= 19.52 (dependencia opcional con rango) |
+| Vanilla Delight 1.0.5, Ocean's Delight 1.0.3 | | 1.0.6 / 1.0.4 usan clases de Farmer's Delight 1.3 (`NoClassDefFoundError`) aunque declaran 1.2 |
+| Iris 1.8.12 | | 1.8.14 rompe el mixin de Iris de Accelerated Rendering 1.0.8 |
+| Athena 4.0.2 | | 4.0.6 rompe un mixin de AllTheLeaks |
 | Easy NPC 6.11 | | el bundle 6.11 exige `[6.11,7.0)` |
 | ScalableLux 0.1.0.1, Flerovium 1.0.17 | | las nuevas son alpha/beta y no hay ganancia clara |
 
@@ -70,6 +74,6 @@ y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
 
 ## Pendiente
 
-- Reasignar teclas después del primer arranque (los mods nuevos registran sus teclas al iniciar): ver `docs/KEYBINDS.md`.
+- Evaluar Enhanced Celestials 2 (soporte nativo de shaders), anunciado dentro del juego.
 - Escribir la cadena de quests de FTB Quests siguiendo la ruta del README.
 - Revisar la config de Apotheosis (tiers, rareza de afijos) y la de Enhanced Celestials (frecuencia de lunas de sangre) tras jugar unas horas.

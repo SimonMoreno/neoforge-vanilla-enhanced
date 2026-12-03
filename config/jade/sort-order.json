@@ -1,4 +1,8 @@
 {
+  "apotheosis:adventure": null,
+  "apothic_enchanting:ench": null,
+  "apothic_enchanting:raven_stats": null,
+  "apothic_spawners:spawner": null,
   "balm:jade": null,
   "beer:beer": null,
   "corpse:corpse": null,
@@ -71,6 +75,9 @@
   "toms_storage:inventory_config": null,
   "toms_storage:inventory_connector": null,
   "toms_storage:inventory_hopper": null,
+  "twilightforest:chiseled_bookshelf_spawner": null,
+  "twilightforest:drying_rack": null,
+  "twilightforest:quest_ram_wool": null,
   "untitledduckmod:lay_egg": null,
   "untitledduckmod:next_eat": null,
   "waystones:waystone": null

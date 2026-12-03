@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.1] - 2026-12-03: primer arranque verificado
+- Probado en el juego: arranca en ~75 s, crea un mundo nuevo y entra sin desconexiones.
+- Quitado Do a Barrel Roll (desconectaba al entrar al mundo).
+- Pins: Vanilla Delight 1.0.5, Ocean's Delight 1.0.3, Iris 1.8.12, Athena 4.0.2.
+- Esquema de teclas sin conflictos (`docs/KEYBINDS.md`); Tab, `/` y L vuelven a estar asignadas.
+
 ## [0.2.0] - 2026-12-03: auditoría y capa RPG
 - Capa RPG: Apotheosis, Iron's Spells, Cataclysm, Mowzie's, Twilight Forest, Aether, Born in Chaos,
   Enhanced Celestials, When Dungeons Arise, Lootr, Artifacts, Guard Villagers.

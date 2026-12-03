@@ -52,6 +52,9 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "apothic_spawners": {
+    "spawner": true
+  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -61,17 +64,6 @@
   },
   "ftbquests": {
     "barrier": true
-  },
-  "untitledduckmod": {
-    "lay_egg": true,
-    "next_eat": true
-  },
-  "dynamictrees": {
-    "rooty_water": true,
-    "pod": true,
-    "fruit": true,
-    "rooty": true,
-    "branch": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -84,16 +76,35 @@
     "block_properties": false,
     "mod_name": true
   },
+  "apotheosis": {
+    "adventure": true
+  },
+  "balm": {
+    "jade": true
+  },
+  "apothic_enchanting": {
+    "ench": true
+  },
+  "twilightforest": {
+    "drying_rack": true,
+    "chiseled_bookshelf_spawner": true,
+    "quest_ram_wool": true
+  },
+  "untitledduckmod": {
+    "lay_egg": true,
+    "next_eat": true
+  },
+  "dynamictrees": {
+    "rooty_water": true,
+    "pod": true,
+    "fruit": true,
+    "rooty": true,
+    "branch": true
+  },
   "waystones": {
     "waystone": true
   },
   "corpse": {
     "corpse": true
-  },
-  "beer": {
-    "beer": true
-  },
-  "balm": {
-    "jade": true
   }
 }
