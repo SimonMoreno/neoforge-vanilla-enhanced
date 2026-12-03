@@ -31,15 +31,16 @@ progresión RPG.
 | ConnectorExtras | Solo servía de puente para mods de Fabric que ya no están. |
 | Twigs (Fabric), Celestial (Fabric) | Reemplazados por sus builds nativas de NeoForge. |
 
-Sinytra Connector + Forgified Fabric API **se mantienen** solo para Continuity (CTM de Excalibur y Clarent),
-CIT Resewn (CIT de Excalibur, Clarent y Beautiful Enchanted Books) y Do a Barrel Roll.
+Sinytra Connector + Forgified Fabric API **se mantienen** solo para Continuity (CTM de Excalibur y Clarent)
+y Do a Barrel Roll. Se probó CIT Resewn vía Connector y **falla** (`ArmorFeatureRendererMixin`), así que los
+CIT de Excalibur, Clarent y Beautiful Enchanted Books no tienen efecto en NeoForge 1.21.1 por ahora.
 
 ## Agregados
 
 Apotheosis 8.9 (+ Apothic Attributes, Enchanting, Spawners, Patchouli), Gateways to Eternity, Iron's Spells 3.16
 (+ Iron's Lib), Curios + Accessories Compat Layer (un solo sistema de slots para Aether/Accessories y Curios),
 L_Ender's Cataclysm (+ Lionfish API), Mowzie's Mobs, Twilight Forest 4.8, The Aether 1.5, Born in Chaos,
-Enhanced Celestials (+ Data Anchor), When Dungeons Arise, Lootr, Artifacts, Guard Villagers, CIT Resewn.
+Enhanced Celestials (+ Data Anchor), When Dungeons Arise, Lootr, Artifacts, Guard Villagers, 
 
 Descartados tras verificarlos: **IDAS** (declara Create, Quark y Supplementaries como obligatorios), **Deeper and Darker**
 y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
@@ -55,6 +56,7 @@ y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
 | Hybrid Aquatic 1.5.5 | | 1.7.x exige `hapi`, que tampoco está publicado |
 | Lili's Lucky Lures 1.1.3 | | 1.1.6 exige Let's Do Foundation |
 | Monolib 2.1.0 | | 4.x es un cambio mayor de API para Disenchanting Table y New Slab Variants |
+| Polymorph 1.1.0 | | 1.2.0 exige JEI >= 19.52 (dependencia opcional con rango) |
 | Easy NPC 6.11 | | el bundle 6.11 exige `[6.11,7.0)` |
 | ScalableLux 0.1.0.1, Flerovium 1.0.17 | | las nuevas son alpha/beta y no hay ganancia clara |
 

@@ -48,7 +48,7 @@ def scan(name, data, owner):
             for mid, deps in (d.get('dependencies') or {}).items():
                 for dep in deps:
                     typ = str(dep.get('type', 'required' if dep.get('mandatory', True) else 'optional')).lower()
-                    if typ in ('required', 'incompatible'):
+                    if typ in ('required', 'incompatible', 'optional'):
                         reqs.append((owner, mid, dep.get('modId'), dep.get('versionRange', ''), typ, dep.get('side', 'BOTH')))
             break
     if 'fabric.mod.json' in n:
@@ -69,6 +69,8 @@ for owner, mid, dep, rng, typ, side in reqs:
     if typ == 'required':
         if not have: print(f'MISSING  {owner} ({mid}) needs {dep} {rng} [{side}]'); bad += 1
         elif not inrange(have[0], rng): print(f'VERSION  {owner} ({mid}) needs {dep} {rng}, have {have[0]} from {have[1]}'); bad += 1
+    elif typ == 'optional' and have and not inrange(have[0], rng):
+        print(f'OPTIONAL {owner} ({mid}) supports {dep} {rng} only, have {have[0]} from {have[1]}'); bad += 1
     elif typ == 'incompatible' and have and inrange(have[0], rng):
         print(f'CONFLICT {owner} ({mid}) incompatible with {dep} {rng} (have {have[0]} from {have[1]})'); bad += 1
 dups = {}
