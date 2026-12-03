@@ -32,7 +32,7 @@ progresión RPG.
 | ConnectorExtras | Solo servía de puente para mods de Fabric que ya no están. |
 | Twigs (Fabric) | Reemplazado por su build nativa de NeoForge. Celestial se queda en Fabric: la build "NeoForge" 2.0 de Modrinth crashea (accessor con nombres intermediary de Fabric). |
 
-Sinytra Connector + Forgified Fabric API **se mantienen** solo para Continuity (CTM de Excalibur y Clarent)
+Sinytra Connector + Forgified Fabric API **se mantienen** solo para Continuity (CTM de Excalibur y Clarent) y
 Celestial (cielos custom de Excalibur, Clarent y Cubic Sun & Moon). Se probó CIT Resewn vía Connector y **falla** (`ArmorFeatureRendererMixin`), así que los
 CIT de Excalibur, Clarent y Beautiful Enchanted Books no tienen efecto en NeoForge 1.21.1 por ahora.
 
