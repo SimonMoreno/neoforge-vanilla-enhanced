@@ -29,10 +29,10 @@ progresión RPG.
 | FastAsyncWorldSave, SmoothChunk | C2ME ya hace E/S de chunks asíncrona; tres sistemas sobre el guardado son riesgo de corrupción. |
 | Sleep Anytime | Rompe la tensión de las lunas de sangre (Enhanced Celestials). |
 | ConnectorExtras | Solo servía de puente para mods de Fabric que ya no están. |
-| Twigs (Fabric), Celestial (Fabric) | Reemplazados por sus builds nativas de NeoForge. |
+| Twigs (Fabric) | Reemplazado por su build nativa de NeoForge. Celestial se queda en Fabric: la build "NeoForge" 2.0 de Modrinth crashea (accessor con nombres intermediary de Fabric). |
 
 Sinytra Connector + Forgified Fabric API **se mantienen** solo para Continuity (CTM de Excalibur y Clarent)
-y Do a Barrel Roll. Se probó CIT Resewn vía Connector y **falla** (`ArmorFeatureRendererMixin`), así que los
+Do a Barrel Roll y Celestial (cielos custom de Excalibur, Clarent y Cubic Sun & Moon). Se probó CIT Resewn vía Connector y **falla** (`ArmorFeatureRendererMixin`), así que los
 CIT de Excalibur, Clarent y Beautiful Enchanted Books no tienen efecto en NeoForge 1.21.1 por ahora.
 
 ## Agregados
