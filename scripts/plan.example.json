@@ -1,0 +1,5 @@
+{
+ "remove": ["Essential_*.jar","EasyMagic-*.jar","enhanced_enchanting-*.jar","beer-*.jar","passiveshield-*.jar","cerulean-*.jar","doespotatotick-*.jar","duplicationless-*.jar","ruok-*.jar","fastasyncworldsave-*.jar","smoothchunk-*.jar","sleepanytime-*.jar","twigs-4.0.0.jar","celestial_1.21_fabric-2.0.jar","ConnectorExtras-*.jar"],
+ "keep_version": ["sodium-neoforge-*","sodium-extra-*","reeses-sodium-options-*","monolib-*","easy_npc*","FarmersDelight-*","Ping-Wheel-*","ScalableLux-*","flerovium-*"],
+ "add": ["apotheosis","apothic-attributes","apothic-enchanting","apothic-spawners","patchouli","gateways-to-eternity","irons-spells-n-spellbooks","irons-lib","curios","accessories-compat-layer","l_enders-cataclysm","lionfish-api","mowzies-mobs","aether","borninchaos","enhanced-celestials","data-anchor","when-dungeons-arise","idas","lootr","artifacts","guard-villagers","twigs","celestial"]
+}

@@ -1,0 +1,17 @@
+# CLAUDE.md: guía para agentes que trabajen en este modpack
+
+Instancia de CurseForge: Minecraft 1.21.1, NeoForge 21.1.268+, Java 21. Repo = configs + docs + scripts.
+Los jars y los zips **nunca** se commitean (licencias); `.gitignore` ya los excluye.
+
+## Reglas
+- Antes de cambiar mods: `python -I scripts/stage.py mods <staging> <plan.json>` y después
+  `python -I scripts/resolve.py <carpeta_final> <version_neoforge>`. No copiar a `mods/` si resolve reporta
+  MISSING, VERSION o CONFLICT (ignorar solo `needs minecraft [1.21,1.21.1)`).
+- Respetar la tabla "Versiones fijadas" de `docs/AUDIT.md`; agregar ahí el motivo de cada pin nuevo.
+- Mods de Fabric solo vía Connector y como último recurso: preferir siempre la build nativa de NeoForge.
+- Resourcepacks: el orden vive en `options.txt` (`resourcePacks`, el primero es el de más abajo).
+  Excalibur es la base; Fresh Animations y sus addons van arriba; EFA al tope.
+- Después de cada sesión de juego, revisar `logs/latest.log` con `grep -E "/ERROR\]|FATAL"`
+  antes de leerlo entero (pesa miles de líneas).
+- Regenerar `docs/MODS.md` y anotar en `docs/CHANGELOG.md` en cada cambio de mods.
+- Python con `-I`; las descargas van a carpetas temporales, no a `mods/` directo.
