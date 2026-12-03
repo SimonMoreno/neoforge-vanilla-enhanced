@@ -1,0 +1,10 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "repeatable_contracts"
+	group: ""
+	id: "4AF8A00BA5A44191"
+	order_index: 9
+	quest_links: [ ]
+	quests: [ ]
+}

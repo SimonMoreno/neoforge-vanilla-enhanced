@@ -1,0 +1,230 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "survival_basic"
+	group: ""
+	id: "79880CD8D01A3B74"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7350157EF45DEA43"
+			rewards: [
+				{
+					id: "75CE539AB185876D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 16
+					id: "6904919429F59A9F"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "431978F5A203F516"
+				item: { count: 1, id: "minecraft:wooden_pickaxe" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			id: "184820820A301090"
+			rewards: [
+				{
+					id: "45CD3FC9B5FAEC04"
+					item: {
+						count: 1
+						id: "farmersdelight:milk_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "3F5486D493D303A4"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:adventure/sleep_in_bed"
+				criterion: ""
+				id: "5BFB12449A1538D7"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			id: "46C86575ADF97E55"
+			rewards: [
+				{
+					id: "1C6D7D84B2B131C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "48EEE0BED5D0AED1"
+					item: {
+						count: 1
+						id: "minecraft:beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "14D6A89EE87C0CAC"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -6.0d
+		}
+		{
+			id: "01716638B96A287C"
+			rewards: [
+				{
+					id: "40B101A73DAA5AB5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "48FCC09F3E77E79E"
+					item: {
+						count: 1
+						id: "minecraft:bow"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1388E78BB2EAABE3"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:adventure/kill_a_mob"
+				criterion: ""
+				id: "58479ACCCB7BE518"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			id: "48ABAF4E4F170679"
+			rewards: [{
+				count: 8
+				id: "2DB5CA4142AB7726"
+				item: {
+					count: 1
+					id: "minecraft:coal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:story/smelt_iron"
+				criterion: ""
+				id: "40075027D4F02668"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "3A8970B14FB72D9C"
+			rewards: [
+				{
+					id: "20D22E0F02A86AC1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					command: "/effect give @p minecraft:resistance 120 1 false"
+					icon: {
+						components: {
+							"ftbquests:icon": "enhanced_enchanting:textures/mob_effect/invincibility.png"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "4AA99F1F016B3F81"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "667FBF6F7CAB2BEE"
+					item: { count: 1, id: "shieldexp:wooden_shield" }
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "6F6EA30BAB67A3F8"
+					item: { count: 1, id: "minecraft:shield" }
+					only_from_crafting: true
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			id: "0A8880B30B549578"
+			rewards: [{
+				count: 8
+				id: "3D702377E1B32275"
+				item: {
+					count: 1
+					id: "minecraft:raw_copper"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "237FD114A4E24E79"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			id: "6C2F774CFD1CDFE6"
+			rewards: [
+				{
+					count: 16
+					id: "092674B2BA5747C3"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "4AC3C066CDF0B03F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "5DE674DEB88D4505"
+				item: { count: 1, id: "minecraft:iron_pickaxe" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+	]
+}

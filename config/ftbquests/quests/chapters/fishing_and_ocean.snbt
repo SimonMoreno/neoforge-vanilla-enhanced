@@ -1,0 +1,10 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fishing_and_ocean"
+	group: ""
+	id: "52D173C2EEC3C4EB"
+	order_index: 5
+	quest_links: [ ]
+	quests: [ ]
+}

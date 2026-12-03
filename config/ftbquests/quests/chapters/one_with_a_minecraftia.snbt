@@ -1,0 +1,10 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "one_with_a_minecraftia"
+	group: ""
+	id: "112C2840E4840DE6"
+	order_index: 10
+	quest_links: [ ]
+	quests: [ ]
+}

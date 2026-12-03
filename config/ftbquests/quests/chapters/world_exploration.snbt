@@ -1,0 +1,269 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "world_exploration"
+	group: ""
+	id: "575BB12FBF683BD3"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:iron_boots"
+			}
+			id: "220CC6333AA706E5"
+			rewards: [
+				{
+					id: "31188E62EC5B81AF"
+					item: {
+						count: 1
+						id: "vanilladelight:honey_cake_slice"
+					}
+					type: "item"
+				}
+				{
+					command: "/effect give @p minecraft:speed 120 1 false"
+					id: "6259A6527DA06175"
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/mob_effect/speed.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "24E0CC598E7A49D6"
+				stat: "minecraft:walk_one_cm"
+				type: "stat"
+				value: 6000
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "50239D0F5E8C1D38"
+			rewards: [
+				{
+					id: "5EF397EC6BBD262D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2F4516EA4B0A8C03"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "waystones:waystone"
+				}
+				id: "7928CA1EE375F9B0"
+				stat: "waystones:waystone_activated"
+				type: "stat"
+				value: 1
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6F100C549EA87F83"
+			rewards: [
+				{
+					id: "7A6DEB89FE5DCED0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "49CB929A83E4B0F3"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "minecraft:strong_swiftness"
+							}
+						}
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "waystones:waystone"
+				}
+				id: "66528B7CFB606F0D"
+				stat: "waystones:waystone_activated"
+				type: "stat"
+				value: 10
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "46D4D4A86067B669"
+			rewards: [
+				{
+					id: "02A66FFBC2293C88"
+					item: {
+						count: 1
+						id: "minecraft:water_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "69B0B2982D27FD80"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "minecraft:fire_resistance"
+							}
+						}
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					biome: "#terralith:volcanic"
+					id: "70EA1C48A5E81E3A"
+					type: "biome"
+				}
+				{
+					biome: "biomesoplenty:volcano"
+					id: "3F997F4B46339F25"
+					type: "biome"
+				}
+			]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "296DEEF76A70688E"
+			rewards: [{
+				count: 64
+				id: "00F37187E25023EA"
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				biome: "biomesoplenty:redwood_forest"
+				id: "0CE147659CD330CF"
+				type: "biome"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "2082279A3384123C"
+			rewards: [{
+				id: "1F8535B7F50FF643"
+				item: {
+					count: 1
+					id: "minecraft:purple_bed"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "152573155C989E43"
+				structure: "mvs:house"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "50EF72EA84B53428"
+			rewards: [
+				{
+					id: "130D15C661C57FA9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1CA2E419B6D8EC22"
+					item: {
+						count: 1
+						id: "untitledduckmod:duck_egg"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "375E8361AE8E1689"
+				structure: "mvs:duck"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "3E6DABDFE8BEA94D"
+			rewards: [{
+				command: "/effect give @p minecraft:jump_boost 160 2 true"
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/mob_effect/jump_boost.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6834C13A0710D32C"
+				type: "command"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:rabbit_foot"
+				}
+				id: "0C8A3A47B463F96A"
+				stat: "minecraft:jump"
+				type: "stat"
+				value: 2000
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "5297525382B8C100"
+			rewards: [
+				{
+					count: 24
+					id: "3165DEE61A48A455"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2395F22B2CC18CD4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "ftblibrary:textures/faces/minecraft/horse.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "3696B6EB68F740D3"
+				stat: "minecraft:horse_one_cm"
+				type: "stat"
+				value: 8000
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+	]
+}

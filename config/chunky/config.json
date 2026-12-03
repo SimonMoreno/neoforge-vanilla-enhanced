@@ -1,0 +1,16 @@
+{
+    "version": 1,
+    "threads": 18,
+    "batchSize": 12,
+    "sleepTime": 0,
+    "tickInterval": 1,
+    "maxConcurrentTasks": 10,
+    "useNativeAcceleration": true,
+    "useDimensionWhitelist": false,
+    "dimensionWhitelist": [],
+    "maxRetries": 1,
+    "flushInterval": 2000,
+    "saveOnPause": false,
+    "autosaveInterval": 1200,
+    "progressDisplayInterval": 5
+}

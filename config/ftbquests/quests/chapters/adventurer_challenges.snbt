@@ -1,0 +1,10 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "adventurer_challenges"
+	group: ""
+	id: "7F4D8B0C7C1BC991"
+	order_index: 8
+	quest_links: [ ]
+	quests: [ ]
+}

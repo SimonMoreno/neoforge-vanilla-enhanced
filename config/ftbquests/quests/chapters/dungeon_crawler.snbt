@@ -1,0 +1,10 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dungeon_crawler"
+	group: ""
+	id: "72FC8D9F71ABCCF0"
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+}
