@@ -39,3 +39,4 @@ realms_persistence.json
 *.log
 *.log.gz
 config/.idea/
+config/**/*.bak
