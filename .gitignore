@@ -16,7 +16,7 @@ essential/
 xaero/
 XaeroWaypoints_BACKUP*/
 .mixin.out/
-data/
+/data/
 moddata/
 dynamic-data-pack-cache/
 dynamic-resource-pack-cache/

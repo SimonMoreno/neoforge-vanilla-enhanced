@@ -5,11 +5,11 @@
 	#Sets Terrablender region weight for the primary region.
 	# Default: 11
 	# Range: 0 ~ 2147483646
-	primary_region_weight = 11
+	primary_region_weight = 8
 	#Sets Terrablender region weight for the secondary region.
 	# Default: 8
 	# Range: 0 ~ 2147483646
-	secondary_region_weight = 8
+	secondary_region_weight = 6
 	#Sets Terrablender region weight for the rare region.
 	# Default: 1
 	# Range: 0 ~ 2147483646

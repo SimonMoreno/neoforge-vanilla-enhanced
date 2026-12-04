@@ -30,6 +30,8 @@ los sistemas de magia con reglas de Brandon Sanderson y la fantasía oscura de *
 4. **Veterano**: The Aether, los primeros jefes de Cataclysm, gemas de Apotheosis y subir el tier del mundo.
 5. **Leyenda**: jefes finales de Cataclysm, tiers altos de Apotheosis, Wither y Dragón.
 
+La ruta **no es lineal**: los tiers de mundo de Apotheosis se desbloquean venciendo a *cualquier* jefe del rango
+(Twilight, Mowzie's, Iron's, Aether, Cataclysm, Born in Chaos o vanilla). Detalle y números en [`docs/BALANCE.md`](docs/BALANCE.md).
 Las quests de FTB Quests (`config/ftbquests`) son el lugar donde formalizar esta ruta; hoy son un esqueleto.
 
 ## Instalación
@@ -63,7 +65,8 @@ y addons de mods no instalados.
 ```
 config/            configs de los mods (fuente de verdad)
 options.txt        teclas, orden de resourcepacks, video
-docs/              MODS.md, AUDIT.md, KEYBINDS.md, CHANGELOG.md
+docs/              MODS.md, AUDIT.md, BALANCE.md, KEYBINDS.md, CHANGELOG.md
+config/paxi/       datapack y resourcepack globales del pack (progresión, lunas, textos)
 scripts/           herramientas de auditoría (Python 3.11+, sin dependencias externas)
 ```
 

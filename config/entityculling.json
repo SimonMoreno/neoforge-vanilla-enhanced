@@ -67,7 +67,15 @@
     "cinematiccataclysm:ancient_remnant_cutscene",
     "createbigcannons:cannon_carriage",
     "createbigcannons:pitch_contraption",
-    "cinematiccataclysm:ignis_cutscene"
+    "cinematiccataclysm:ignis_cutscene",
+    "twilightforest:naga",
+    "twilightforest:hydra",
+    "cataclysm:the_leviathan",
+    "cataclysm:ignis",
+    "cataclysm:the_harbinger",
+    "cataclysm:scylla",
+    "mowziesmobs:frostmaw",
+    "irons_spellbooks:dead_king"
   ],
   "disableF3": false,
   "skipEntityCulling": false,

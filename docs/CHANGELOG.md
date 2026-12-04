@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0] - 2026-12-03: balance, progresión no lineal y mundo
+- Tiers de Apotheosis no lineales: Ascent, Summit y Pinnacle se desbloquean con cualquier jefe de una lista
+  (Twilight, Mowzie's, Iron's, Aether, Born in Chaos, Cataclysm, vanilla). Datapack global vía Paxi.
+- Apotheosis Balance Configurator: afijos y gemas al 60 %, vida extra al 50 % de eso.
+- Topes de Apothic Enchanting: Filo/Poder VII, Protección VI, Botín/Fortuna/Señuelo V, entre otros.
+- Spice of Life: +6 corazones a lo largo de 75 comidas (antes +10 con 25).
+- Lunas de sangre más raras y con menos picos de entidades, pero con más XP.
+- Estructuras: spread global 1,3 (antes 2,5); jefes, mazmorras, Aether, Twilight y pueblos en 1,0; relleno en 1,6.
+- Biomas: regiones de TerraBlender más grandes y más peso para Terralith.
+- Rendimiento: ServerCore dinámico (solo tick de chunks y tope de mobs), tope de cría, aldeanos encerrados;
+  jefes excluidos del culling de ticks de Immersive Optimization y EntityCulling; distancia de entidades al 200 %.
+- Nuevos mods: Paxi 5.1.3, Apotheosis Balance Configurator 2.1.0. Detalle en `docs/BALANCE.md`.
+
 ## [0.2.1] - 2026-12-03: primer arranque verificado
 - Probado en el juego: arranca en ~75 s, crea un mundo nuevo y entra sin desconexiones.
 - Quitado Do a Barrel Roll (desconectaba al entrar al mundo).

@@ -15,3 +15,6 @@ Los jars y los zips **nunca** se commitean (licencias); `.gitignore` ya los excl
   antes de leerlo entero (pesa miles de líneas).
 - Regenerar `docs/MODS.md` y anotar en `docs/CHANGELOG.md` en cada cambio de mods.
 - Python con `-I`; las descargas van a carpetas temporales, no a `mods/` directo.
+- Balance y progresión: `docs/BALANCE.md`. El datapack global vive en `config/paxi/` (Paxi lo carga en todos los mundos);
+  se regenera con `python -I scripts/build_balance_pack.py`. Los tiers de Apotheosis usan tags `nve:*_bosses`.
+- `config/sparsestructures.json5`: no volver a un spread global alto; los jefes ya tienen distancias grandes en sus mods.

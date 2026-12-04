@@ -41,7 +41,8 @@ CIT de Excalibur, Clarent y Beautiful Enchanted Books no tienen efecto en NeoFor
 Apotheosis 8.9 (+ Apothic Attributes, Enchanting, Spawners, Patchouli), Gateways to Eternity, Iron's Spells 3.16
 (+ Iron's Lib), Curios + Accessories Compat Layer (un solo sistema de slots para Aether/Accessories y Curios),
 L_Ender's Cataclysm (+ Lionfish API), Mowzie's Mobs, Twilight Forest 4.8, The Aether 1.5, Born in Chaos,
-Enhanced Celestials (+ Data Anchor), When Dungeons Arise, Lootr, Artifacts, Guard Villagers, 
+Enhanced Celestials (+ Data Anchor), When Dungeons Arise, Lootr, Artifacts, Guard Villagers.
+En 0.3.0: Paxi (datapacks globales desde `config/paxi`) y Apotheosis Balance Configurator. Ver `docs/BALANCE.md`.
 
 Descartados tras verificarlos: **IDAS** (declara Create, Quark y Supplementaries como obligatorios), **Deeper and Darker**
 y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
@@ -76,4 +77,4 @@ y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
 
 - Evaluar Enhanced Celestials 2 (soporte nativo de shaders), anunciado dentro del juego.
 - Escribir la cadena de quests de FTB Quests siguiendo la ruta del README.
-- Revisar la config de Apotheosis (tiers, rareza de afijos) y la de Enhanced Celestials (frecuencia de lunas de sangre) tras jugar unas horas.
+- Ajustar los multiplicadores de `docs/BALANCE.md` (Apotheosis 60 %, vida 50 %) después de jugar unas horas.

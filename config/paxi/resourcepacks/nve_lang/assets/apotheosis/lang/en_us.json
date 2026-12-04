@@ -1,0 +1,8 @@
+{
+  "advancements.apotheosis.progression.ascent.desc": "Equip a full set of Uncommon gear and slay an Invader or any early boss (Naga, Lich, Minoshroom, Wroughtnaut, Umvuthi, Dead King, Slider, Pumpkinhead, Krampus...)",
+  "advancements.apotheosis.progression.ascent.criteria.kill_boss": "Slay an early boss",
+  "advancements.apotheosis.progression.summit.desc": "Equip a full set of Rare gear and slay a mid-game boss: Wither, Elder Guardian, Hydra, Knight Phantom, Ur-Ghast, Frostmaw, Valkyrie Queen, Tyros, Netherite Monstrosity...",
+  "advancements.apotheosis.progression.summit.criteria.kill_boss": "Slay a mid-game boss",
+  "advancements.apotheosis.progression.pinnacle.desc": "Equip a full set of Epic gear and slay a legendary foe: Ender Dragon, Snow Queen, Sun Spirit, Ignis, Leviathan, Harbinger, Ancient Remnant, Maledictus or Scylla",
+  "advancements.apotheosis.progression.pinnacle.criteria.kill_boss": "Slay a legendary boss"
+}

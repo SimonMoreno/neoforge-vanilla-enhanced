@@ -1,6 +1,6 @@
 # Lista de mods
 
-Generado con `python -I scripts/modmeta.py mods out.json`. 249 jars.
+Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 
 | modId | versión | loader | archivo |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 249 jars.
 | alternate_current | 1.9.0 | neo | `alternate_current-mc1.21-1.9.0.jar` |
 | ambientsounds | 6.3.4 | neo | `AmbientSounds_NEOFORGE_v6.3.4_mc1.21.1.jar` |
 | apotheosis | 8.9.0 | neo | `Apotheosis-1.21.1-8.9.0.jar` |
+| apotheosis_balance | 2.1.0 | neo | `apotheosis_balance-1.21.1-2.1.0.jar` |
 | apothic_attributes | 2.11.0 | neo | `ApothicAttributes-1.21.1-2.11.0.jar` |
 | apothic_enchanting | 1.6.4 | neo | `ApothicEnchanting-1.21.1-1.6.4.jar` |
 | apothic_spawners | 1.4.0 | neo | `ApothicSpawners-1.21.1-1.4.0.jar` |
@@ -170,6 +171,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 249 jars.
 | particle_core | 0.3.3+1.21+neoforge | neo | `particle_core-0.3.3+1.21+neoforge.jar` |
 | particlerain | 4.0.4 | neo | `particlerain-4.0.4+1.21.1-neoforge.jar` |
 | patchouli | 1.21.1-93-NEOFORGE | neo | `Patchouli-1.21.1-93-NEOFORGE.jar` |
+| paxi | 1.21.1-NeoForge-5.1.3 | neo | `Paxi-1.21.1-NeoForge-5.1.3.jar` |
 | pickupnotifier | 21.1.1 | neo | `PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar` |
 | pingwheel | 1.12.1 | neo | `Ping-Wheel-1.12.1-neoforge-1.21.1.jar` |
 | placebo | 9.9.4 | neo | `Placebo-1.21.1-9.9.4.jar` |

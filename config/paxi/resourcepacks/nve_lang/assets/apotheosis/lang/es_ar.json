@@ -1,0 +1,8 @@
+{
+  "advancements.apotheosis.progression.ascent.desc": "Equipá un set completo Poco Común y vencé a un Invasor o a cualquier jefe temprano (Naga, Liche, Minoshroom, Wroughtnaut, Umvuthi, Rey Muerto, Slider, Pumpkinhead, Krampus...)",
+  "advancements.apotheosis.progression.ascent.criteria.kill_boss": "Vencer a un jefe temprano",
+  "advancements.apotheosis.progression.summit.desc": "Equipá un set completo Raro y vencé a un jefe intermedio: Wither, Guardián Anciano, Hidra, Caballero Fantasma, Ur-Ghast, Frostmaw, Reina Valquiria, Tyros, Monstruosidad de Netherita...",
+  "advancements.apotheosis.progression.summit.criteria.kill_boss": "Vencer a un jefe intermedio",
+  "advancements.apotheosis.progression.pinnacle.desc": "Equipá un set completo Épico y vencé a un enemigo legendario: Dragón del End, Reina de las Nieves, Espíritu Solar, Ignis, Leviatán, Heraldo, Remanente Ancestral, Maledictus o Scylla",
+  "advancements.apotheosis.progression.pinnacle.criteria.kill_boss": "Vencer a un jefe legendario"
+}
