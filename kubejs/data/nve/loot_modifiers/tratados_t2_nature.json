@@ -27,18 +27,6 @@
     },
     {
      "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/mushroom_mines/mushroom_mines_ores"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/mushroom_mines/mushroom_mines_tools"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/mushroom_mines/mushroom_mines_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
      "loot_table_id": "dungeons_arise:chests/mushroom_village/mushroom_village_treasure"
     },
     {

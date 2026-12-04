@@ -1,0 +1,20 @@
+{
+ "name": "nve.book.mixta",
+ "icon": "minecraft:water_bucket",
+ "category": "patchouli:mundo",
+ "sortnum": 11,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.mixta.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.mixta.1"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.mixta.2"
+  }
+ ]
+}

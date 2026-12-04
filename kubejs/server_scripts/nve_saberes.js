@@ -35,16 +35,16 @@ ItemEvents.rightClicked(e => {
 const NVE_BOSSES = {
   // Ascent: enseñan rango Avanzado (2). Summit: Santo (3). Pinnacle: Rey (4). null = la escuela que más te sirva.
   'twilightforest:naga': [2, 'nature'], 'twilightforest:lich': [2, 'blood'], 'twilightforest:minoshroom': [2, 'nature'],
-  'mowziesmobs:ferrous_wroughtnaut': [2, null], 'mowziesmobs:umvuthi': [2, 'holy'], 'irons_spellbooks:dead_king': [2, 'blood'],
-  'aether:slider': [2, null], 'born_in_chaos_v1:lord_pumpkinhead': [2, 'fire'], 'born_in_chaos_v1:krampus': [2, 'ice'],
+  'mowziesmobs:ferrous_wroughtnaut': [2, 'earth'], 'mowziesmobs:umvuthi': [2, 'holy'], 'irons_spellbooks:dead_king': [2, 'blood'],
+  'aether:slider': [2, 'earth'], 'born_in_chaos_v1:lord_pumpkinhead': [2, 'fire'], 'born_in_chaos_v1:krampus': [2, 'ice'],
   'born_in_chaos_v1:lifestealer_true_form': [2, 'blood'],
   'minecraft:wither': [3, 'blood'], 'minecraft:elder_guardian': [3, null], 'twilightforest:hydra': [3, 'fire'],
   'twilightforest:knight_phantom': [3, null], 'twilightforest:ur_ghast': [3, 'fire'], 'twilightforest:alpha_yeti': [3, 'ice'],
-  'mowziesmobs:frostmaw': [3, 'ice'], 'mowziesmobs:sculptor': [3, 'nature'], 'aether:valkyrie_queen': [3, 'lightning'],
+  'mowziesmobs:frostmaw': [3, 'ice'], 'mowziesmobs:sculptor': [3, 'earth'], 'aether:valkyrie_queen': [3, 'wind'],
   'irons_spellbooks:fire_boss': [3, 'fire'], 'cataclysm:netherite_monstrosity': [3, 'fire'], 'cataclysm:ender_guardian': [3, 'ender'],
   'minecraft:ender_dragon': [4, 'ender'], 'twilightforest:snow_queen': [4, 'ice'], 'aether:sun_spirit': [4, 'holy'],
-  'cataclysm:ignis': [4, 'fire'], 'cataclysm:the_leviathan': [4, null], 'cataclysm:the_harbinger': [4, 'lightning'],
-  'cataclysm:ancient_remnant': [4, 'nature'], 'cataclysm:maledictus': [4, null], 'cataclysm:scylla': [4, 'lightning']
+  'cataclysm:ignis': [4, 'fire'], 'cataclysm:the_leviathan': [4, 'ice'], 'cataclysm:the_harbinger': [4, 'lightning'],
+  'cataclysm:ancient_remnant': [4, 'earth'], 'cataclysm:maledictus': [4, null], 'cataclysm:scylla': [4, 'wind']
 }
 // Magos errantes: enseñan lo básico de su escuela (Intermedio) a veces.
 const NVE_MAGES = {

@@ -1,0 +1,16 @@
+{
+ "name": "nve.book.materia",
+ "icon": "minecraft:packed_mud",
+ "category": "patchouli:mundo",
+ "sortnum": 12,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.materia.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.materia.1"
+  }
+ ]
+}

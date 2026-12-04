@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.5.0] - 2026-12-04: las Seis Escuelas
+- Nuevo mod propio **NVE Arts** (`addon/`, se compila con Gradle y no se versiona el jar): 58 hechizos de
+  *Mushoku Tensei* para Iron's Spells con nombres de la novela y cantos originales. Bala de Fuego, Llama del Éxodo,
+  Bola de Agua, Cumulonimbo, Cero Absoluto, Relámpago, Cañón de Piedra, Fortaleza de Tierra, Tornado,
+  Curación Radiante, Barrera de Confinamiento, Perturbar Magia y el resto (tabla en `docs/ARTES.md`).
+- Escuelas nuevas **Tierra** y **Viento** (atributos, tipos de daño, focos, pergaminos, anillos y tratados);
+  el hielo de Iron's pasa a ser **Agua** (Hidromancia) y la Tormenta es su rama.
+- Leyes de la magia: canto audible con círculo mágico o silencio (−35 % de tiempo) desde Avanzado o con el
+  *Tratado del lanzamiento sin palabras*; forma Normal/Concentrada/Expandida (tecla `-`); el recipiente de maná
+  crece al vaciarlo, más cuanto antes; reacciones mixtas sobre *Empapado*; materia conjurada que se desmorona
+  salvo en silencio; *Perturbar Magia* y *Maná perturbado*.
+- Saberes: 10 escuelas, tratados de Tierra y Viento, cofres temáticos (desiertos y minas → Tierra; torres y cielo →
+  Viento; naufragios → Agua), el Tratado sin palabras en bibliotecas y cámaras del tesoro, jefes con escuela nueva
+  (Ferrous Wroughtnaut, Slider, Sculptor y Ancient Remnant → Tierra; Valkyrie Queen y Scylla → Viento; Leviathan → Agua)
+  y seis capítulos nuevos en *Lore of the World*.
+- 265 jars.
+
 ## [0.4.0] - 2026-12-04: mundo vivo y Saberes
 - **Saberes** (KubeJS): la magia de Iron's se comprende, no se sube de nivel. Cinco rangos por escuela
   (Principiante → Rey) que se ganan leyendo tratados y practicando; el rango limita el nivel de los hechizos

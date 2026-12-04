@@ -1,0 +1,238 @@
+{
+ "fire_bullet": {
+  "en": ["Fire Bullet", "The first spell of every fire mage: a ball of flame thrown from the palm. Shaped Expanded, it bursts on impact.", "Flame asleep in all things, gather in my palm and fly!"],
+  "es": ["Bala de Fuego", "El primer hechizo de todo piromante: una bola de llamas lanzada desde la palma. Con forma Expandida, estalla al impactar.", "¡Llama que dormís en todas las cosas, juntate en mi palma y volá!"]
+ },
+ "heat_hand": {
+  "en": ["Heat Hand", "Heat poured through your hand: melts snow and ice, thaws frozen allies and scorches whoever stands in front.", "Warmth of the hearth, flow through my fingers."],
+  "es": ["Mano Ardiente", "Calor que fluye por tu mano: derrite nieve y hielo, descongela aliados y quema a quien tengas delante.", "Calor del hogar, corré por mis dedos."]
+ },
+ "heat_island": {
+  "en": ["Heat Island", "Raises the temperature of the ground in a wide circle. Enemies inside smoulder; frost and water dry out.", "Let the earth remember the sun."],
+  "es": ["Isla de Calor", "Eleva la temperatura del suelo en un círculo amplio. Los enemigos adentro arden de a poco; la escarcha y el agua se secan.", "Que la tierra recuerde al sol."]
+ },
+ "burning_place": {
+  "en": ["Burning Place", "Sets the ground ablaze where you look.", "Become a pyre beneath their feet."],
+  "es": ["Lugar Ardiente", "Prende fuego el suelo donde mirás.", "Volvete hoguera bajo sus pies."]
+ },
+ "flame_slice": {
+  "en": ["Flame Slice", "A crescent of fire that cuts through every enemy in its path.", "Crimson edge, cleave the wind!"],
+  "es": ["Tajo de Llamas", "Una media luna de fuego que atraviesa a todos los enemigos en su camino.", "¡Filo carmesí, partí el viento!"]
+ },
+ "flame_pillar": {
+  "en": ["Flame Pillar", "A column of fire erupts from the ground where you aim and keeps burning for a moment.", "Rise, red tower, and touch the sky!"],
+  "es": ["Pilar de Llamas", "Una columna de fuego brota del suelo donde apuntás y sigue ardiendo un momento.", "¡Alzate, torre roja, y tocá el cielo!"]
+ },
+ "ex_flame": {
+  "en": ["Ex Flame", "The advanced fireball: larger, slower and far more explosive.", "Great flame, devour all that stands before me!"],
+  "es": ["Ex Llama", "La bola de fuego avanzada: más grande, más lenta y mucho más explosiva.", "¡Gran llama, devorá todo lo que se alce ante mí!"]
+ },
+ "exodus_flame": {
+  "en": ["Exodus Flame", "A Saint-rank sphere of fire the size of a house. Chanted aloud, its heat burns the caster as well; cast in silence, the mage holds it at arm's length.", "Fire that ends the world, I speak your name: burn even my shadow!"],
+  "es": ["Llama del Éxodo", "Una esfera de fuego de rango Santo, del tamaño de una casa. Si se canta en voz alta, su calor quema también al lanzador; en silencio, el mago la mantiene a distancia.", "Fuego que termina el mundo, digo tu nombre: ¡quemá hasta mi sombra!"]
+ },
+ "magma_gush": {
+  "en": ["Magma Gush", "Mixed magic: fire melts the earth it conjures, flooding the ground ahead with magma that cools after a while.", "Stone, forget your shape; flow as the mountain's blood!"],
+  "es": ["Brote de Magma", "Magia mixta: el fuego funde la tierra que conjura e inunda el suelo de magma que al rato se enfría.", "Piedra, olvidá tu forma: ¡fluí como la sangre de la montaña!"]
+ },
+ "flash_over": {
+  "en": ["Flash Over", "The air itself ignites in a great sphere around the point you aim at.", "Every breath of air, become fire at once!"],
+  "es": ["Combustión Súbita", "El aire mismo se enciende en una gran esfera alrededor del punto al que apuntás.", "¡Cada aliento de aire, volvete fuego a la vez!"]
+ },
+
+ "water_ball": {
+  "en": ["Water Ball", "A ball of conjured water. Douses flames and soaks whoever it hits: the root of every mixed reaction.", "Blessing of water, gather and strike."],
+  "es": ["Bola de Agua", "Una bola de agua conjurada. Apaga el fuego y empapa a quien golpea: la raíz de toda reacción mixta.", "Bendición del agua, juntate y golpeá."]
+ },
+ "water_shield": {
+  "en": ["Water Shield", "Raises a wall of flowing water that stops projectiles and pushes enemies back.", "Flowing veil, stand between harm and me."],
+  "es": ["Escudo de Agua", "Levanta un muro de agua corriente que frena proyectiles y empuja a los enemigos.", "Velo que fluye, ponete entre el daño y yo."]
+ },
+ "ice_blade": {
+  "en": ["Ice Blade", "Conjures a sword of ice that freezes what it cuts. It melts when its time runs out, and at once in the Nether.", "Water, harden into an edge in my hand."],
+  "es": ["Espada de Hielo", "Conjura una espada de hielo que congela lo que corta. Se derrite cuando se le acaba el tiempo, y al instante en el Nether.", "Agua, endurecete en un filo en mi mano."]
+ },
+ "waterfall": {
+  "en": ["Waterfall", "A steady stream of water: soaks, puts out fires, fills cauldrons and waters farmland. Sneak to leave a water source behind.", "Pour, endless spring."],
+  "es": ["Cascada", "Un chorro constante de agua: empapa, apaga incendios, llena calderos y riega cultivos. Agachado, deja una fuente de agua.", "Derramate, manantial sin fin."]
+ },
+ "water_cannon": {
+  "en": ["Water Cannon", "A pressurised jet that hammers and drives back everything in a line.", "Torrent, pierce the line!"],
+  "es": ["Cañón de Agua", "Un chorro a presión que golpea y empuja todo lo que encuentra en línea recta.", "¡Torrente, perforá la línea!"]
+ },
+ "ice_pillar": {
+  "en": ["Ice Pillar", "A column of ice bursts beneath the target. With nothing aimed at, look down or sneak to rise on it yourself.", "Frozen spire, rise from the deep!"],
+  "es": ["Pilar de Hielo", "Una columna de hielo brota bajo el objetivo. Sin objetivo, mirá abajo o agachate para subirte vos.", "¡Aguja helada, alzate desde lo hondo!"]
+ },
+ "water_splash": {
+  "en": ["Water Splash", "Water bursts all around you, soaking every enemy close by.", "Scatter, waves, around me!"],
+  "es": ["Salpicadura", "El agua estalla a tu alrededor y empapa a todos los enemigos cercanos.", "¡Olas, dispérsense a mi alrededor!"]
+ },
+ "icicle_edge": {
+  "en": ["Icicle Edge", "Sharp icicles shot at great speed.", "Frozen fang, bite!"],
+  "es": ["Filo de Carámbano", "Carámbanos afilados disparados a gran velocidad.", "¡Colmillo helado, mordé!"]
+ },
+ "flood_flush": {
+  "en": ["Flood Flush", "A wave sweeps the ground ahead, soaking and dragging enemies away.", "Rivers, break your banks!"],
+  "es": ["Inundación", "Una ola barre el suelo de adelante, empapa y arrastra a los enemigos.", "¡Ríos, rompan sus orillas!"]
+ },
+ "icicle_field": {
+  "en": ["Icicle Field", "Covers an area in spikes of ice that wound and slow whoever crosses it.", "Let winter sprout from the ground."],
+  "es": ["Campo de Carámbanos", "Cubre una zona de púas de hielo que hieren y frenan a quien la cruce.", "Que el invierno brote del suelo."]
+ },
+ "icicle_break": {
+  "en": ["Icicle Break", "A volley of icicles that spreads as it flies.", "Shatter and fall, shards of winter!"],
+  "es": ["Lluvia de Carámbanos", "Una andanada de carámbanos que se abre en el aire.", "¡Quiébrense y caigan, astillas del invierno!"]
+ },
+ "blizzard_storm": {
+  "en": ["Blizzard Storm", "Icicles burst from you in every direction.", "White storm, tear through all that surrounds me!"],
+  "es": ["Ventisca", "Carámbanos salen disparados de vos en todas las direcciones.", "¡Tormenta blanca, desgarrá todo lo que me rodea!"]
+ },
+ "squall": {
+  "en": ["Squall", "Calls rain over the land: waters the crops and soaks everything under the open sky.", "Clouds, gather and weep."],
+  "es": ["Chubasco", "Llama a la lluvia: riega los cultivos y empapa todo lo que esté a cielo abierto.", "Nubes, júntense y lloren."]
+ },
+ "frost_nova": {
+  "en": ["Frost Nova", "Mixed magic of water and wind: a freezing wave that turns soaked enemies into solid ice.", "Breath of the north, still every heart!"],
+  "es": ["Nova de Escarcha", "Magia mixta de agua y viento: una onda helada que convierte en hielo macizo a los enemigos empapados.", "¡Aliento del norte, detené cada corazón!"]
+ },
+ "deep_mist": {
+  "en": ["Deep Mist", "Mixed magic of water and fire: a thick mist that blinds enemies inside it.", "Water and fire, become a veil of white."],
+  "es": ["Niebla Profunda", "Magia mixta de agua y fuego: una niebla espesa que ciega a los enemigos que quedan adentro.", "Agua y fuego, vuélvanse un velo blanco."]
+ },
+ "cumulonimbus": {
+  "en": ["Cumulonimbus", "The Saint-rank storm: a thundercloud over the area that soaks everything below and strikes it with lightning.", "Heavens, pile up your clouds and let the thunder speak!"],
+  "es": ["Cumulonimbo", "La tormenta de rango Santo: una nube de tormenta sobre la zona que empapa todo lo de abajo y lo castiga con rayos.", "Cielos, apilen sus nubes ¡y que hable el trueno!"]
+ },
+ "absolute_zero": {
+  "en": ["Absolute Zero", "The coldest point water can reach: everything around you freezes solid.", "Cease, all motion. Cease, all warmth. Silence."],
+  "es": ["Cero Absoluto", "El punto más frío que puede alcanzar el agua: todo a tu alrededor se congela.", "Que cese todo movimiento. Que cese todo calor. Silencio."]
+ },
+ "electric": {
+  "en": ["Electric", "A shock that runs through the target, paralysing it and breaking any spell it was casting. Soaked enemies pass it on.", "Spark, run through flesh and thought!"],
+  "es": ["Eléctrico", "Una descarga que recorre al objetivo, lo paraliza y rompe el hechizo que estuviera lanzando. Los empapados la contagian.", "¡Chispa, recorré la carne y el pensamiento!"]
+ },
+ "lightning": {
+  "en": ["Lightning", "The King-rank storm spell: three bolts fall on your target. Soaked enemies carry the current.", "Hammer of the sky, fall thrice upon my foe!"],
+  "es": ["Relámpago", "El hechizo de rango Rey de la tormenta: tres rayos caen sobre tu objetivo. Los empapados conducen la corriente.", "Martillo del cielo, ¡caé tres veces sobre mi enemigo!"]
+ },
+
+ "wind_blast": {
+  "en": ["Wind Blast", "A blast of air that throws enemies back. Sneak or look down to launch yourself instead.", "Wind, push!"],
+  "es": ["Ráfaga", "Un golpe de aire que arroja lejos a los enemigos. Agachado o mirando abajo, te impulsa a vos.", "¡Viento, empujá!"]
+ },
+ "vacuum_wave": {
+  "en": ["Vacuum Wave", "A blade of compressed air that cuts at a distance.", "Emptiness, become a blade."],
+  "es": ["Onda de Vacío", "Una hoja de aire comprimido que corta a distancia.", "Vacío, volvete filo."]
+ },
+ "wind_bind": {
+  "en": ["Wind Bind", "Wraps the target in spinning wind and holds it in place.", "Coil, air, and hold them fast."],
+  "es": ["Atadura de Viento", "Envuelve al objetivo en viento giratorio y lo deja clavado en el lugar.", "Enroscate, aire, y sujetalos."]
+ },
+ "blast": {
+  "en": ["Blast", "Mixed magic of wind and fire: an explosion of burning air.", "Fire, ride the wind and burst!"],
+  "es": ["Estallido", "Magia mixta de viento y fuego: una explosión de aire ardiente.", "¡Fuego, montá el viento y estallá!"]
+ },
+ "sonic_blast": {
+  "en": ["Sonic Blast", "A shockwave of sound that stuns, shatters glass and strips leaves.", "Roar, sky!"],
+  "es": ["Estallido Sónico", "Una onda de choque sonora que aturde, rompe vidrios y arranca hojas.", "¡Rugí, cielo!"]
+ },
+ "tornado_impact": {
+  "en": ["Tornado Impact", "A drilling spiral of wind that pierces and drags.", "Spiral, bore through them!"],
+  "es": ["Impacto de Tornado", "Una espiral de viento que taladra, atraviesa y arrastra.", "¡Espiral, perforalos!"]
+ },
+ "bora_blast": {
+  "en": ["Bora Blast", "Mixed magic of wind and water: a freezing gale that chills and drives enemies back.", "Cold wind of the mountains, sweep the field!"],
+  "es": ["Ráfaga Bora", "Magia mixta de viento y agua: un vendaval helado que congela y hace retroceder.", "Viento frío de las montañas, ¡barré el campo!"]
+ },
+ "violent_storm": {
+  "en": ["Violent Storm", "Winds rage around you, tossing every enemy close by.", "Storm, rage without a master!"],
+  "es": ["Tormenta Violenta", "Los vientos rugen a tu alrededor y revolean a todos los enemigos cercanos.", "¡Tormenta, rugí sin dueño!"]
+ },
+ "tornado": {
+  "en": ["Tornado", "Summons a tornado that pulls enemies in and lifts them. Its winds clear the rain.", "Twist the sky into a spear and drive it down!"],
+  "es": ["Tornado", "Invoca un tornado que atrae y levanta a los enemigos. Sus vientos despejan la lluvia.", "¡Retorcé el cielo en una lanza y clavala!"]
+ },
+
+ "rock_bullet": {
+  "en": ["Rock Bullet", "A fist-sized stone flung at the target.", "Stone, fly."],
+  "es": ["Bala de Roca", "Una piedra del tamaño de un puño lanzada al objetivo.", "Piedra, volá."]
+ },
+ "earth_wall": {
+  "en": ["Earth Wall", "Raises a wall of earth before you. Cast in silence and Concentrated, it stays for good.", "Ground, stand up and shield me!"],
+  "es": ["Muro de Tierra", "Levanta un muro de tierra frente a vos. En silencio y con forma Concentrada, queda para siempre.", "¡Suelo, ponete de pie y protegeme!"]
+ },
+ "sand_cloud": {
+  "en": ["Sand Cloud", "A cloud of sand that blinds and chokes.", "Dust, blind their eyes."],
+  "es": ["Nube de Arena", "Una nube de arena que ciega y ahoga.", "Polvo, cegá sus ojos."]
+ },
+ "stone_cannon": {
+  "en": ["Stone Cannon", "A hardened, spinning shell of stone. Concentrated, it pierces; Expanded, it hurls whatever it hits.", "Stone, spin and harden: shatter all before you!"],
+  "es": ["Cañón de Piedra", "Un proyectil de piedra endurecido y girando. Concentrado, atraviesa; Expandido, revolea lo que golpea.", "Piedra, girá y endurecete: ¡destrozá todo a tu paso!"]
+ },
+ "earth_lance": {
+  "en": ["Earth Lance", "Spikes of earth erupt in a line toward the target. With nothing aimed at, a pillar lifts you up.", "Spears of the deep, rise!"],
+  "es": ["Lanza de Tierra", "Púas de tierra brotan en línea hacia el objetivo. Sin objetivo, un pilar te levanta.", "¡Lanzas de lo profundo, alcense!"]
+ },
+ "earth_pillar": {
+  "en": ["Rockfall", "Tears earth loose above the target and drops it as a boulder that stuns on impact.", "Mountain, let a piece of you fall!"],
+  "es": ["Desprendimiento", "Arranca tierra sobre el objetivo y la deja caer como una roca que aturde al impactar.", "Montaña, ¡dejá caer un pedazo de vos!"]
+ },
+ "quagmire": {
+  "en": ["Quagmire", "Mixed magic of earth and water: the ground turns to deep mud that traps everything in it.", "Earth, drink the water and swallow their steps."],
+  "es": ["Pantano", "Magia mixta de tierra y agua: el suelo se vuelve barro profundo que atrapa todo lo que pisa.", "Tierra, bebé el agua y tragate sus pasos."]
+ },
+ "earth_fortress": {
+  "en": ["Earth Fortress", "Raises a stone dome around you, with a doorway. Cast in silence, it stays.", "Walls of the world, enclose me!"],
+  "es": ["Fortaleza de Tierra", "Levanta una cúpula de piedra a tu alrededor, con una puerta. En silencio, queda.", "¡Muros del mundo, encerrame!"]
+ },
+ "earth_hedgehog": {
+  "en": ["Earth Hedgehog", "Spikes burst from the ground all around you.", "Bristle, earth!"],
+  "es": ["Erizo de Tierra", "Púas brotan del suelo a tu alrededor.", "¡Erizate, tierra!"]
+ },
+ "sandstorm": {
+  "en": ["Sandstorm", "A great storm of sand that scours and blinds everything in it.", "Desert, rise and swallow the land!"],
+  "es": ["Tormenta de Arena", "Una gran tormenta de arena que lija y ciega todo lo que atrapa.", "Desierto, ¡alzate y tragate la tierra!"]
+ },
+
+ "healing": {
+  "en": ["Healing", "Beginner healing: closes the cuts of whoever you look at, or your own.", "Light that mends, close what was opened."],
+  "es": ["Curación", "Curación de principiante: cierra los cortes de quien mirás, o los tuyos.", "Luz que repara, cerrá lo que fue abierto."]
+ },
+ "x_healing": {
+  "en": ["Greater Healing", "Intermediate healing: sets bones and lifts slowness, weakness and fatigue.", "Light that mends, set what was broken."],
+  "es": ["Curación Mayor", "Curación intermedia: suelda huesos y quita lentitud, debilidad y fatiga.", "Luz que repara, uní lo que se quebró."]
+ },
+ "shine_healing": {
+  "en": ["Shine Healing", "Advanced healing: grave wounds close, every harmful effect is cleansed and the body keeps mending.", "Light of dawn, give back what was lost and let it shine anew."],
+  "es": ["Curación Radiante", "Curación avanzada: cierra heridas graves, limpia todo efecto dañino y el cuerpo sigue sanando.", "Luz del alba, devolvé lo perdido y que vuelva a brillar."]
+ },
+ "detoxification": {
+  "en": ["Detoxification", "Draws out poisons and sickness. Each level cures more.", "Impurity, leave this body."],
+  "es": ["Desintoxicación", "Extrae venenos y males. Cada nivel cura más.", "Impureza, dejá este cuerpo."]
+ },
+ "magic_shield": {
+  "en": ["Magic Shield", "A barrier that shields you and nearby allies from magic, fire and frost.", "Veil of light, turn the spell aside."],
+  "es": ["Escudo Mágico", "Una barrera que te protege a vos y a tus aliados cercanos de la magia, el fuego y el frío.", "Velo de luz, desviá el hechizo."]
+ },
+ "physical_shield": {
+  "en": ["Physical Shield", "Raises a wall of hardened light that stops arrows and pushes enemies back.", "Wall of light, take the blow for me."],
+  "es": ["Escudo Físico", "Levanta un muro de luz endurecida que frena flechas y empuja a los enemigos.", "Muro de luz, recibí el golpe por mí."]
+ },
+ "exorcist_light": {
+  "en": ["Exorcist Light", "A mote of pure light. Weak against the living, devastating against the undead.", "Light, show the dead the way out."],
+  "es": ["Luz Exorcista", "Una mota de luz pura. Débil contra los vivos, devastadora contra los no muertos.", "Luz, mostrales a los muertos la salida."]
+ },
+ "confinement_barrier": {
+  "en": ["Confinement Barrier", "A Divine Strike barrier: a cube of light seals in everything around the target. Nothing gets in or out, not even arrows.", "Four walls, a floor, a sky: close, and let nothing pass."],
+  "es": ["Barrera de Confinamiento", "Una barrera de golpe divino: un cubo de luz encierra todo lo que rodea al objetivo. Nada entra ni sale, ni siquiera flechas.", "Cuatro muros, un suelo, un cielo: ciérrense, y que nada pase."]
+ },
+ "lamplight_spirits": {
+  "en": ["Lamplight Spirits", "Summons little spirits of light that orbit you and light up the dark.", "Little lights, keep me company."],
+  "es": ["Espíritus Farol", "Invoca espíritus de luz que te orbitan e iluminan la oscuridad.", "Lucecitas, háganme compañía."]
+ },
+ "disturb_magic": {
+  "en": ["Disturb Magic", "Unravels magic: destroys spells in flight, breaks casting and dispels conjured fields. The target cannot cast for a while.", "Mana, forget your shape."],
+  "es": ["Perturbar Magia", "Desarma la magia: destruye hechizos en vuelo, corta lanzamientos y disipa campos conjurados. El objetivo no puede lanzar por un rato.", "Maná, olvidá tu forma."]
+ }
+}

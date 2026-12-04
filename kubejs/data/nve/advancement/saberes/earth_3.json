@@ -1,0 +1,20 @@
+{
+ "parent": "nve:saberes/earth_2",
+ "display": {
+  "icon": {
+   "id": "nve:tratado_earth_3"
+  },
+  "title": {
+   "translate": "advancements.nve.earth_3.title"
+  },
+  "description": {
+   "translate": "advancements.nve.earth_3.description"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "rank": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

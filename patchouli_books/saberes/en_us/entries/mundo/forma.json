@@ -1,0 +1,16 @@
+{
+ "name": "nve.book.forma",
+ "icon": "minecraft:amethyst_shard",
+ "category": "patchouli:mundo",
+ "sortnum": 9,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.forma.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.forma.1"
+  }
+ ]
+}

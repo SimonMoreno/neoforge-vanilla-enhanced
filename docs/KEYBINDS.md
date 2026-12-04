@@ -12,6 +12,7 @@ Ctrl es correr y Shift agacharse: los atajos con Ctrl van solo en pantallas que 
 | R | Rueda de hechizos (Iron's Spells) |
 | V | Lanzar hechizo seleccionado (Iron's Spells) |
 | Alt izq. + rueda | Cambiar hechizo de la barra (Iron's Spells) |
+| - (guion) | Cambiar la forma de los hechizos silenciosos: Normal, Concentrada, Expandida (NVE Arts) |
 | Bloq Mayús | Quemar metales (Allomancy; las teclas por metal quedan libres para asignar) |
 | P | Órdenes a tus reclutas (Recruits) |
 | Ctrl + U / Ctrl + M | Equipo y mapa de facciones (Recruits) |

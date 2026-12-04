@@ -6,7 +6,8 @@
 
 const SpellRegistry = Java.loadClass('io.redspace.ironsspellbooks.api.registry.SpellRegistry')
 
-global.nveSchools = ['fire', 'ice', 'lightning', 'holy', 'ender', 'blood', 'evocation', 'nature']
+// earth y wind son escuelas del addon nve_arts (Las Seis Escuelas); 'ice' se muestra como Agua (Hidromancia).
+global.nveSchools = ['fire', 'ice', 'lightning', 'holy', 'ender', 'blood', 'evocation', 'nature', 'earth', 'wind']
 global.nvePractice = [0, 15, 60, 200, 500]
 
 global.nveTag = function (player) {
@@ -43,7 +44,8 @@ global.nveTryAdvance = function (player, school) {
 
 function nveSchoolOf(schoolType) {
   const id = schoolType.getId()
-  if (String(id.getNamespace()) !== 'irons_spellbooks') return null
+  const ns = String(id.getNamespace())
+  if (ns !== 'irons_spellbooks' && ns !== 'nve_arts') return null
   const path = String(id.getPath())
   return global.nveSchools.indexOf(path) >= 0 ? path : null
 }

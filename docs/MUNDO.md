@@ -33,8 +33,10 @@ Implementado en KubeJS (`kubejs/startup_scripts/nve_saberes.js`, `kubejs/server_
 
 ### Rangos por escuela
 
-Ocho escuelas con nombre propio: Piromancia (fuego), Criomancia (hielo), la Tormenta (rayo), la Luz (sagrada),
-la Distancia (ender), Hemomancia (sangre), Evocación y lo Verde (naturaleza).
+Diez escuelas con nombre propio: Piromancia (fuego), Hidromancia (agua, el hielo de Iron's), la Tormenta (rayo),
+la Luz (sagrada), la Distancia (ender), Hemomancia (sangre), Evocación, lo Verde (naturaleza), y las dos del addon
+NVE Arts: Geomancia (tierra) y Aeromancia (viento). Las leyes de la magia (canto y silencio, forma, recipiente,
+magia mixta) y los 58 hechizos de *Mushoku Tensei* están en [`ARTES.md`](ARTES.md).
 
 | Rango | Rareza de hechizo que domina | Práctica necesaria | Tratado necesario |
 |---|---|---|---|

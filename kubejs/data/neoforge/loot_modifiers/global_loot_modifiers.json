@@ -2,6 +2,7 @@
  "replace": false,
  "entries": [
   "nve:tratados_t1_blood",
+  "nve:tratados_t1_earth",
   "nve:tratados_t1_fire",
   "nve:tratados_t1_holy_lib",
   "nve:tratados_t1_ice",
@@ -9,6 +10,7 @@
   "nve:tratados_t1_mixto_lib",
   "nve:tratados_t1_nature",
   "nve:tratados_t2_blood",
+  "nve:tratados_t2_earth",
   "nve:tratados_t2_ender",
   "nve:tratados_t2_ender_lib",
   "nve:tratados_t2_evocation",
@@ -22,7 +24,9 @@
   "nve:tratados_t2_mixto_lib",
   "nve:tratados_t2_nature",
   "nve:tratados_t2_nature_lib",
+  "nve:tratados_t2_wind",
   "nve:tratados_t3_blood",
+  "nve:tratados_t3_earth",
   "nve:tratados_t3_ender",
   "nve:tratados_t3_ender_lib",
   "nve:tratados_t3_evocation",
@@ -32,6 +36,7 @@
   "nve:tratados_t3_ice",
   "nve:tratados_t3_lightning",
   "nve:tratados_t3_mixto",
-  "nve:tratados_t3_mixto_lib"
+  "nve:tratados_t3_mixto_lib",
+  "nve:tratados_t3_wind"
  ]
 }

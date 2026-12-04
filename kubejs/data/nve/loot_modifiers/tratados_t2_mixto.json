@@ -63,18 +63,6 @@
     },
     {
      "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/mines_treasure_big"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/mines_treasure_medium"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/mines_treasure_small"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
      "loot_table_id": "dungeons_arise:chests/mining_complex/mining_complex_dripstone_normal"
     },
     {
@@ -120,14 +108,6 @@
     {
      "condition": "neoforge:loot_table_id",
      "loot_table_id": "minecraft:chests/buried_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "minecraft:chests/desert_pyramid"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "minecraft:chests/shipwreck_treasure"
     },
     {
      "condition": "neoforge:loot_table_id",

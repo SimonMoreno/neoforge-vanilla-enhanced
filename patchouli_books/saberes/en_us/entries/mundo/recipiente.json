@@ -1,0 +1,16 @@
+{
+ "name": "nve.book.recipiente",
+ "icon": "minecraft:glass_bottle",
+ "category": "patchouli:mundo",
+ "sortnum": 10,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.recipiente.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.recipiente.1"
+  }
+ ]
+}

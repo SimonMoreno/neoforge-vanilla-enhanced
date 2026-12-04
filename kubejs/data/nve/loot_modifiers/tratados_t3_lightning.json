@@ -12,14 +12,6 @@
     {
      "condition": "neoforge:loot_table_id",
      "loot_table_id": "aether:chests/dungeon/silver/silver_dungeon_reward"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_normal"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_treasure"
     }
    ]
   }

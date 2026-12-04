@@ -15,10 +15,6 @@
     },
     {
      "condition": "neoforge:loot_table_id",
-     "loot_table_id": "cataclysm:chests/desert_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
      "loot_table_id": "dungeons_arise:chests/keep_kayra/keep_kayra_garden_normal"
     },
     {

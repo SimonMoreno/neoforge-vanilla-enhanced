@@ -27,4 +27,8 @@ Los jars y los zips **nunca** se commitean (licencias); `.gitignore` ya los excl
   tira "redeclaration" (mover la lógica a una función). Un error en un script de cliente puede cerrar el juego:
   todo handler nativo va en try/catch. Patchouli: los libros externos van en `patchouli_books/<id>` con el contenido
   ahí mismo (no `use_resource_pack`), id `patchouli:<id>`, y solo se registran al iniciar.
+- Addon propio `addon/` (NVE Arts, `docs/ARTES.md`): `./gradlew build` con JDK 21 (lee Iron's de `../mods`) y copiar
+  `build/libs/nve_arts-*.jar` a `mods/` después de `resolve.py`. Los recursos salen de `python -I addon/tools/gen_resources.py`
+  (textos en `addon/tools/*.json`). El rango de Iron's es `[1.21.1-3.16,)` (su versión lleva el prefijo de MC).
+  El hielo de Iron's se llama Agua/Hidromancia; earth y wind son escuelas `nve_arts:*` que Saberes también rankea.
 - `config/sparsestructures.json5`: no volver a un spread global alto; los jefes ya tienen distancias grandes en sus mods.

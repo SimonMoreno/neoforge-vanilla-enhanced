@@ -45,8 +45,18 @@
      "weight": 2
     },
     {
+     "type": "minecraft:item",
+     "name": "nve:tratado_earth_2",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_wind_2",
+     "weight": 2
+    },
+    {
      "type": "minecraft:empty",
-     "weight": 51
+     "weight": 63
     }
    ]
   },
@@ -94,8 +104,32 @@
      "weight": 2
     },
     {
+     "type": "minecraft:item",
+     "name": "nve:tratado_earth_1",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_wind_1",
+     "weight": 2
+    },
+    {
      "type": "minecraft:empty",
-     "weight": 37
+     "weight": 47
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "nve_arts:wordless_treatise",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 16
     }
    ]
   }

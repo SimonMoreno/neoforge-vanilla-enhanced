@@ -53,6 +53,11 @@ Descartados: **Supplementaries** y **Amendments** (declaran incompatibilidad con
 que están fijados), **Epic Fight** (reemplaza el combate de Better Combat) y **Malum** (se superpone con Occultism).
 Cold Sweat registra 10 errores `Error parsing config` por biomas de Biomes O' Plenty que ya no existen: son inofensivos.
 
+En 0.5.0: **NVE Arts** (`nve_arts`), mod propio que se compila desde `addon/` (no viene de Modrinth; `stage.py` no
+aplica). Antes de copiarlo a `mods/` se corre `resolve.py` sobre una copia de `mods/` con el jar nuevo: 0 problemas
+fuera de los falsos positivos de siempre. Depende de Iron's Spells `[1.21.1-3.16,)`: Iron's publica su versión como
+`1.21.1-3.16.4`, por eso un rango `[3.16,)` no lo acepta.
+
 ## Versiones fijadas a propósito
 
 | Mod | Se queda en | Por qué |

@@ -45,8 +45,18 @@
      "weight": 2
     },
     {
+     "type": "minecraft:item",
+     "name": "nve:tratado_earth_2",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_wind_2",
+     "weight": 2
+    },
+    {
      "type": "minecraft:empty",
-     "weight": 117
+     "weight": 147
     }
    ]
   },
@@ -94,8 +104,18 @@
      "weight": 2
     },
     {
+     "type": "minecraft:item",
+     "name": "nve:tratado_earth_1",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_wind_1",
+     "weight": 2
+    },
+    {
      "type": "minecraft:empty",
-     "weight": 91
+     "weight": 113
     }
    ]
   }

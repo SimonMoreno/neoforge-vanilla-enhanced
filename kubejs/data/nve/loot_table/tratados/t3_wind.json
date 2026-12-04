@@ -1,0 +1,137 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_fire_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ice_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_lightning_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_holy_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ender_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_blood_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_evocation_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_nature_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_earth_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_wind_3",
+     "weight": 9
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 342
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_fire_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ice_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_lightning_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_holy_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ender_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_blood_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_evocation_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_nature_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_earth_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_wind_2",
+     "weight": 9
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 102
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "nve_arts:wordless_treatise",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 49
+    }
+   ]
+  }
+ ]
+}

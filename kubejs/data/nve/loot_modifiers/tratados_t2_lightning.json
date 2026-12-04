@@ -43,51 +43,7 @@
     },
     {
      "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/aviary/aviary_normal"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/aviary/aviary_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_normal"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_supply"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_theater"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_rider/heavenly_rider_normal"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/heavenly_rider/heavenly_rider_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
      "loot_table_id": "dungeons_arise:chests/lighthouse/lighthouse_top"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/small_blimp/small_blimp_redstone_chamber"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/small_blimp/small_blimp_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
-     "loot_table_id": "irons_spellbooks:chests/mountain_tower/mountain_tower"
     }
    ]
   }

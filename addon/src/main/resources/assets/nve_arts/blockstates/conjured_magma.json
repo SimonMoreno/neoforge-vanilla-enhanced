@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "stable=false": {
+   "model": "nve_arts:block/conjured_magma"
+  },
+  "stable=true": {
+   "model": "nve_arts:block/conjured_magma"
+  }
+ }
+}

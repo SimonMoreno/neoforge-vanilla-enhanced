@@ -31,6 +31,10 @@ fuerte sale un hechizo lanzado desde un libro. Conocer a un enemigo (bestiario) 
 Junto a las Artes hay otras dos fuentes de poder con sus propias reglas: los metales (Allomancy) y el Velo (Occultism).
 Comando `/saber`; el libro *Lore of the World* lo explica dentro del juego. Diseño completo en [`docs/MUNDO.md`](docs/MUNDO.md).
 
+Sobre eso, el mod propio **NVE Arts** (`addon/`) suma 58 hechizos de *Mushoku Tensei*, las escuelas de Tierra y
+Viento, y leyes con consecuencias: cantar o lanzar en silencio, moldear el hechizo, agrandar el recipiente de maná
+vaciándolo y combinar elementos (agua + rayo, agua + frío...). Ver [`docs/ARTES.md`](docs/ARTES.md).
+
 ## Ruta sugerida (no obligatoria)
 
 1. **Supervivencia**: base, comida variada (Spice of Life premia la variedad) y primeras herramientas.
@@ -82,7 +86,8 @@ y addons de mods no instalados.
 ```
 config/            configs de los mods (fuente de verdad)
 options.txt        teclas, orden de resourcepacks, video
-docs/              MODS.md, AUDIT.md, BALANCE.md, KEYBINDS.md, CHANGELOG.md
+docs/              MODS.md, AUDIT.md, BALANCE.md, MUNDO.md, ARTES.md, KEYBINDS.md, CHANGELOG.md
+addon/             mod propio NVE Arts (Java, Gradle); recursos generados por addon/tools/gen_resources.py
 config/paxi/       datapack y resourcepack globales del pack (progresión, lunas, textos)
 scripts/           herramientas de auditoría y generadores (Python 3.11+, sin dependencias externas)
 kubejs/            Saberes: scripts y recursos generados por scripts/build_lore.py

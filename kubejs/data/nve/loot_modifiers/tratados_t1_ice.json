@@ -7,7 +7,19 @@
    "terms": [
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betteroceanmonuments:chests/upper_side_chamber"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "minecraft:chests/igloo_chest"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/shipwreck_map"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/underwater_ruin_big"
     },
     {
      "condition": "neoforge:loot_table_id",

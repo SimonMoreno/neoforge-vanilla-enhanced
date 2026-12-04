@@ -1,6 +1,6 @@
 # Lista de mods
 
-Generado con `python -I scripts/modmeta.py mods out.json`. 264 jars.
+Generado con `python -I scripts/modmeta.py mods out.json`. 265 jars.
 
 | modId | versión | loader | archivo |
 |---|---|---|---|
@@ -167,6 +167,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 264 jars.
 | nerb | 0.6.2+1.21.1 | neo | `nerb-neoforge-0.6.2+1.21.1.jar` |
 | new_slab_variants | 3.0.1 | neo | `new_slab_variants-merged-1.21.1-3.0.1.jar` |
 | noisium | 2.7.0+mc1.21-1.21.1 | neo | `noisium-neoforge-2.7.0+mc1.21-1.21.1.jar` |
+| nve_arts | 0.5.0 | neo | `nve_arts-0.5.0.jar` (propio, se compila desde `addon/`) |
 | occultism | 1.227.0 | neo | `occultism-1.21.1-neoforge-1.227.0.jar` |
 | oceansdelight | 1.0.3 | neo | `oceansdelight-neoforge-1.0.3-1.21.jar` |
 | octolib | 0.6.3.3 | neo | `OctoLib-NEOFORGE-0.6.3.3+1.21.jar` |

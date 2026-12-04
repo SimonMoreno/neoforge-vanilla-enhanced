@@ -26,6 +26,8 @@ SCHOOLS = {  # id: (color de tapa, color del emblema, emblema)
     'blood': ((110, 14, 22), (230, 60, 60), 'drop'),
     'evocation': ((92, 98, 92), (200, 220, 120), 'fang'),
     'nature': ((52, 110, 40), (170, 230, 90), 'leaf'),
+    'earth': ((120, 84, 50), (236, 200, 130), 'rock'),  # escuelas del addon nve_arts
+    'wind': ((70, 150, 130), (220, 255, 240), 'gust'),
 }
 TIERS = [1, 2, 3, 4]  # Intermedio, Avanzado, Santo, Rey (Principiante no necesita tratado)
 EMBLEMS = {
@@ -37,6 +39,8 @@ EMBLEMS = {
     'drop': ['..x..', '..x..', '.xxx.', 'xxxxx', '.xxx.'],
     'fang': ['x...x', 'xx.xx', '.x.x.', '.x.x.', '.....'],
     'leaf': ['...xx', '..xxx', '.xxx.', 'xxx..', 'x....'],
+    'rock': ['.....', '.xxx.', 'xxxxx', 'xxxxx', '.....'],
+    'gust': ['xxxx.', '....x', 'xxx..', '...x.', 'xx...'],
 }
 
 # ---------- PNG ----------
@@ -81,9 +85,9 @@ for s in SCHOOLS:
 
 # ---------- idiomas ----------
 NAMES = {
-    'en_us': {'fire': 'Pyromancy', 'ice': 'Cryomancy', 'lightning': 'the Storm', 'holy': 'the Light', 'ender': 'Distance',
+    'en_us': {'fire': 'Pyromancy', 'ice': 'Hydromancy', 'earth': 'Geomancy', 'wind': 'Aeromancy', 'lightning': 'the Storm', 'holy': 'the Light', 'ender': 'Distance',
               'blood': 'Hemomancy', 'evocation': 'Evocation', 'nature': 'the Green'},
-    'es': {'fire': 'Piromancia', 'ice': 'Criomancia', 'lightning': 'la Tormenta', 'holy': 'la Luz', 'ender': 'la Distancia',
+    'es': {'fire': 'Piromancia', 'ice': 'Hidromancia', 'earth': 'Geomancia', 'wind': 'Aeromancia', 'lightning': 'la Tormenta', 'holy': 'la Luz', 'ender': 'la Distancia',
            'blood': 'Hemomancia', 'evocation': 'Evocación', 'nature': 'lo Verde'},
 }
 RANKS = {'en_us': ['Beginner', 'Intermediate', 'Advanced', 'Saint', 'King'],
@@ -91,7 +95,9 @@ RANKS = {'en_us': ['Beginner', 'Intermediate', 'Advanced', 'Saint', 'King'],
 LORE = {
     'en_us': {
         'fire': 'Fire is not summoned: it is persuaded. Every flame wants to burn; the caster only chooses where.',
-        'ice': 'Cold is patience made visible. The cryomancer stills the world, one breath at a time.',
+        'ice': 'Water takes the shape of whatever holds it. The hydromancer is the vessel, and cold is only water at rest.',
+        'earth': 'Earth forgets nothing. What the geomancer raises stays, if the geomancer can hold still long enough.',
+        'wind': 'Wind is never seen, only what it moves. The aeromancer learns to push without touching.',
         'lightning': 'The storm keeps no promises. Those who call it must be faster than their own fear.',
         'holy': 'Light mends because it remembers the shape things had before they broke.',
         'ender': 'Distance is a habit of the world, not a law. Break the habit and the road folds.',
@@ -101,7 +107,9 @@ LORE = {
     },
     'es': {
         'fire': 'El fuego no se invoca: se convence. Toda llama quiere arder; el mago solo elige dónde.',
-        'ice': 'El frío es paciencia hecha visible. El criomante aquieta el mundo, un aliento por vez.',
+        'ice': 'El agua toma la forma de lo que la contiene. El hidromante es el recipiente, y el frío es solo agua en reposo.',
+        'earth': 'La tierra no olvida nada. Lo que el geomante levanta queda, si el geomante sabe quedarse quieto.',
+        'wind': 'Al viento nunca se lo ve, solo a lo que mueve. El aeromante aprende a empujar sin tocar.',
         'lightning': 'La tormenta no cumple promesas. Quien la llama tiene que ser más rápido que su propio miedo.',
         'holy': 'La luz cura porque recuerda la forma que las cosas tenían antes de romperse.',
         'ender': 'La distancia es una costumbre del mundo, no una ley. Rompé la costumbre y el camino se pliega.',
@@ -216,7 +224,10 @@ json.dump({'name': 'nve.book.cat', 'description': 'nve.book.cat.desc', 'icon': '
           open(f'{cdir}/categories/mundo.json', 'w', encoding='utf-8'), indent=1)
 ENTRIES = [('fractura', 'minecraft:amethyst_shard', 3), ('artes', 'nve:tratado_fire_1', 4), ('alomancia', 'minecraft:iron_nugget', 3),
            ('velo', 'minecraft:ender_eye', 3), ('noche', 'minecraft:wither_skeleton_skull', 2), ('bestiario', 'minecraft:bone', 2),
-           ('viaje', 'minecraft:compass', 3)]
+           ('viaje', 'minecraft:compass', 3),
+           # Leyes de la magia (addon nve_arts)
+           ('escuelas', 'nve:tratado_earth_1', 3), ('canto', 'nve_arts:wordless_treatise', 3), ('forma', 'minecraft:amethyst_shard', 2),
+           ('recipiente', 'minecraft:glass_bottle', 2), ('mixta', 'minecraft:water_bucket', 3), ('materia', 'minecraft:packed_mud', 2)]
 for i, (e, icon, pages) in enumerate(ENTRIES):
     json.dump({'name': f'nve.book.{e}', 'icon': icon, 'category': 'patchouli:mundo', 'sortnum': i,
                'pages': [{'type': 'patchouli:text', 'text': f'nve.book.{e}.{p}'} for p in range(pages)]},
@@ -252,12 +263,14 @@ T2 = ['dungeon', 'stronghold', 'mansion', 'temple', 'pyramid', 'fortress', 'neth
 T2_NS = {'twilightforest', 'aether', 'mowziesmobs', 'mns', 'cataclysm', 'dungeons_arise', 'apotheosis'}
 THEMES = [  # (escuela, palabras); gana la primera que aparece
     ('fire', ['nether', 'bastion', 'pyromancer', 'scorched', 'ruined_portal', 'piglin', 'foundry', 'blaze', 'firewell']),
-    ('ice', ['igloo', 'ice', 'snow', 'frost', 'frozen']),
+    ('ice', ['igloo', 'ice', 'snow', 'frost', 'frozen', 'shipwreck', 'underwater', 'ocean', 'drowned', 'leviathan']),
     ('blood', ['catacomb', 'crypt', 'coffin', 'burial', 'tomb', 'grave', 'dead_king', 'plague', 'asylum', 'undead', 'pharaoh', 'prison']),
     ('holy', ['temple', 'monastery', 'priest', 'church', 'chapel', 'sanctuary', 'shrine', 'kisegi', 'gold_dungeon']),
-    ('lightning', ['aether:', 'heavenly', 'sky', 'blimp', 'aviary', 'mountain_tower', 'lighthouse', 'storm']),
+    ('wind', ['aviary', 'blimp', 'sky', 'mountain', 'windmill', 'cloud', 'heavenly']),
+    ('lightning', ['aether:', 'lighthouse', 'storm']),
     ('ender', ['end_city', 'stronghold', 'ancient_city']),
     ('evocation', ['illager', 'mansion', 'outpost', 'pillager', 'evoker', 'bandit', 'citadel']),
+    ('earth', ['desert', 'pyramid', 'mineshaft', 'mines_', 'badlands', 'mesa', 'canyon', 'dwarf', 'quarry', 'cave', 'foundry']),
     ('nature', ['jungle', 'mangrove', 'witch', 'mushroom', 'greenwood', 'umvuthana', 'grove', 'twilightforest', 'swamp']),
 ]
 LIB = ['library', 'bookshelf', 'tome', 'cartographer', 'priest']
@@ -283,6 +296,10 @@ mods_list = []
 for (tier, school, lib), tables in sorted(groups.items()):
     name = f't{tier}_{school}' + ('_lib' if lib else '')
     lt = {'type': 'minecraft:chest', 'pools': [pool(r, school, min(0.5, c * (2 if lib else 1))) for r, c in CHANCE[tier]]}
+    wordless = {2: 0.06, 3: 0.04}.get(tier, 0) * (1 if lib else 0) + (0.02 if tier == 3 and not lib else 0)
+    if wordless:  # el Tratado del lanzamiento sin palabras (nve_arts): silencio desde Intermedio
+        lt['pools'].append({'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': 'nve_arts:wordless_treatise', 'weight': 1},
+                                                    {'type': 'minecraft:empty', 'weight': round((1 - wordless) / wordless)}]})
     p = f'{D}/nve/loot_table/tratados/{name}.json'
     os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(lt, open(p, 'w', encoding='utf-8'), indent=1)

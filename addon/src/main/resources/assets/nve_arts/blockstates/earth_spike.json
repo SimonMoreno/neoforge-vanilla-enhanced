@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "stable=false": {
+   "model": "nve_arts:block/earth_spike"
+  },
+  "stable=true": {
+   "model": "nve_arts:block/earth_spike"
+  }
+ }
+}

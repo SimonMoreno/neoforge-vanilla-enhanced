@@ -75,10 +75,6 @@
     },
     {
      "condition": "neoforge:loot_table_id",
-     "loot_table_id": "dungeons_arise:chests/illager_windmill/illager_windmill_treasure"
-    },
-    {
-     "condition": "neoforge:loot_table_id",
      "loot_table_id": "irons_spellbooks:chests/citadel/rampart_chest"
     },
     {

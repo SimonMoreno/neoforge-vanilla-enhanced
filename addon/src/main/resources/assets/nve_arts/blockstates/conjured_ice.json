@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "stable=false": {
+   "model": "nve_arts:block/conjured_ice"
+  },
+  "stable=true": {
+   "model": "nve_arts:block/conjured_ice"
+  }
+ }
+}
