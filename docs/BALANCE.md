@@ -20,7 +20,7 @@ elige su camino:
 | Pinnacle | Épico | Dragón del End, Reina de las Nieves (TF), Espíritu Solar (Aether), Ignis, Leviatán, Heraldo, Remanente Ancestral, Maledictus, Scylla (Cataclysm) |
 
 Las listas son tags (`data/nve/tags/entity_type/*_bosses.json`) con entradas `required: false`: si se quita un mod,
-el datapack sigue cargando. Los textos del logro están en `config/paxi/resourcepacks/nve_lang`.
+el datapack sigue cargando. Los textos del logro (y algunos arreglos de modelos) están en `config/paxi/resourcepacks/nve_assets`.
 El cambio manual de tier (Ctrl+T) sigue activo: subir de tier es una decisión del jugador.
 
 ## Poder del jugador

@@ -39,13 +39,20 @@ Las quests de FTB Quests (`config/ftbquests`) son el lugar donde formalizar esta
 1. CurseForge → instancia → *Profile Options* → **NeoForge 21.1.268 o superior** (Curios y Apotheosis lo exigen).
 2. Los mods (`mods/*.jar`) y resourcepacks **no están en el repo** por licencia; ver [`docs/MODS.md`](docs/MODS.md).
 3. Shader: *Complementary Reimagined r5.10.1*. Euphoria Patcher genera la variante parcheada al iniciar.
-4. **Usar un mundo nuevo**: el worldgen y las estructuras cambiaron.
+4. Con los resourcepacks en su lugar, generar el arreglo de mobs: `python -I scripts/build_mob_fix.py`
+   (crea `resourcepacks/NVE Mob Fix.zip`; ver más abajo).
+5. **Usar un mundo nuevo**: el worldgen y las estructuras cambiaron.
 
 ## Orden de resourcepacks (de abajo hacia arriba)
 
 `Excalibur` → `Clarent` → addons de Excalibur → Enchanted Books / Lanterns / LowOnFire / Lower Shield →
 Cubic Sun & Moon → Enhanced Boss Bars → Immersive Interfaces (+Modded) → Fresh Buckets → Impure Hollow →
-Modded Omelet → **Fresh Animations** → mobs-refreshed-fa → Freshly Modded → **EFA** (siempre arriba).
+Modded Omelet → **Fresh Animations** → mobs-refreshed-fa → *NVE Mob Fix* → Freshly Modded → **EFA** (siempre arriba).
+
+*NVE Mob Fix* lo genera `scripts/build_mob_fix.py` a partir de los packs instalados (no se sube al repo). EFA trae
+modelos y texturas con el layout de Excalibur, mobs-refreshed con otro, y donde cada uno gana una mitad el mob se ve
+roto (esqueleto sin cuerpo, ghast corrido). El pack repone el par de Excalibur + Fresh Animations para esqueleto, stray,
+esqueleto wither, ghast, enderman, endermite, silverfish, hoglin, zoglin, strider y las calaveras.
 
 Desactivados a propósito: *Better Leaves* y *Simple Grass Flowers* (texturas vanilla que pisan a Excalibur y
 agregan miles de texturas de mods no instalados al atlas), *mobs-refreshed* (se usa la variante -fa),

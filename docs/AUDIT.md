@@ -69,6 +69,10 @@ y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
 
 - `mobs-refreshed-fa` estaba **debajo** de Fresh Animations, así que FA lo pisaba. Corregido.
 - EFA (Excalibur x Fresh Animations) va arriba de todo.
+- EFA × mobs-refreshed-fa: 11 mobs quedaban con el modelo de un pack y la textura del otro (tamaños de textura
+  distintos). Se detectó comparando `textureSize` de cada `.jem` ganador con la textura ganadora, incluidas las
+  variantes aleatorias de ETF; lo corrige *NVE Mob Fix* (`scripts/build_mob_fix.py`). Verificado en el juego.
+- Faroles (vanilla y Chipped) sin textura de partícula: arreglado en `config/paxi/resourcepacks/nve_assets`.
 - Better Leaves (4.580 archivos, la mayoría de mods no instalados) y Simple Grass Flowers metían texturas vanilla
   encima de Excalibur e inflaban el atlas de bloques.
 - Fresh Moves: animaciones CEM del jugador que pelean con playerAnimator (Better Combat, Eating Animation).

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1] - 2026-12-03: texturas de mobs
+- Nuevo `scripts/build_mob_fix.py`: genera *NVE Mob Fix* (va entre mobs-refreshed-fa y Freshly Modded) con el par
+  modelo + textura de Excalibur/Fresh Animations para esqueleto, stray, esqueleto wither, ghast, enderman, endermite,
+  silverfish, hoglin, zoglin, strider y las calaveras. Antes el esqueleto se veía sin cuerpo y otros con la piel corrida.
+- Faroles vanilla y de Chipped con textura de partícula (antes, partículas de textura faltante al romperlos).
+- El resourcepack global de Paxi pasa de `nve_lang` a `nve_assets` (textos + arreglos de modelos).
+
 ## [0.3.0] - 2026-12-03: balance, progresión no lineal y mundo
 - Tiers de Apotheosis no lineales: Ascent, Summit y Pinnacle se desbloquean con cualquier jefe de una lista
   (Twilight, Mowzie's, Iron's, Aether, Born in Chaos, Cataclysm, vanilla). Datapack global vía Paxi.

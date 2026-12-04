@@ -1,14 +1,14 @@
-"""Regenera config/paxi (datapack nve_balance + resourcepack nve_lang) a partir de los jars de Apotheosis y Enhanced Celestials.
+"""Regenera config/paxi (datapack nve_balance + resourcepack nve_assets) a partir de los jars de Apotheosis y Enhanced Celestials.
 Uso: python -I scripts/build_balance_pack.py  (desde la raíz de la instancia)"""
 import json, zipfile, os, sys
 sys.stdout.reconfigure(encoding='utf-8')
 root = 'config/paxi/datapacks/nve_balance'
-rp = 'config/paxi/resourcepacks/nve_lang'
+rp = 'config/paxi/resourcepacks/nve_assets'
 def w(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(obj, open(path, 'w', encoding='utf-8', newline='\n'), indent=2, ensure_ascii=False)
 w(f'{root}/pack.mcmeta', {'pack': {'pack_format': 48, 'description': 'NVE: progresion no lineal y balance'}})
-w(f'{rp}/pack.mcmeta', {'pack': {'pack_format': 34, 'description': 'NVE: textos de progresion'}})
+w(f'{rp}/pack.mcmeta', {'pack': {'pack_format': 34, 'description': 'NVE: textos de progresion y arreglos de modelos'}})
 apo = zipfile.ZipFile('mods/Apotheosis-1.21.1-8.9.0.jar')
 bosses = {
  'ascent': ['twilightforest:naga', 'twilightforest:lich', 'twilightforest:minoshroom', 'mowziesmobs:ferrous_wroughtnaut',

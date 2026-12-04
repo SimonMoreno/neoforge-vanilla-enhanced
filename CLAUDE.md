@@ -11,6 +11,9 @@ Los jars y los zips **nunca** se commitean (licencias); `.gitignore` ya los excl
 - Mods de Fabric solo vía Connector y como último recurso: preferir siempre la build nativa de NeoForge.
 - Resourcepacks: el orden vive en `options.txt` (`resourcePacks`, el primero es el de más abajo).
   Excalibur es la base; Fresh Animations y sus addons van arriba; EFA al tope.
+  `NVE Mob Fix.zip` (de `scripts/build_mob_fix.py`) va justo arriba de mobs-refreshed-fa. Si cambian los packs de mobs,
+  regenerarlo y volver a comparar `textureSize` de cada `.jem` ganador con su textura ganadora.
+  Los faroles de `nve_assets` (partículas) son archivos fijos: el script de balance no los genera.
 - Después de cada sesión de juego, revisar `logs/latest.log` con `grep -E "/ERROR\]|FATAL"`
   antes de leerlo entero (pesa miles de líneas).
 - Regenerar `docs/MODS.md` y anotar en `docs/CHANGELOG.md` en cada cambio de mods.

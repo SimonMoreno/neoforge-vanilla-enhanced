@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/template_lantern_item",
+  "textures": {
+    "lantern": "minecraft:block/lantern",
+    "particle": "minecraft:block/lantern"
+  }
+}
