@@ -1,0 +1,35 @@
+{
+ "type": "neoforge:add_table",
+ "table": "nve:tratados/t2_ender",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterstrongholds:chests/armoury"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterstrongholds:chests/cmd_yung"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterstrongholds:chests/common"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterstrongholds:chests/trap"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/stronghold_corridor"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/stronghold_crossing"
+    }
+   ]
+  }
+ ]
+}

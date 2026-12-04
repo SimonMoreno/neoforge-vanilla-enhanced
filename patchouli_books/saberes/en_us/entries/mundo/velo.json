@@ -1,0 +1,20 @@
+{
+ "name": "nve.book.velo",
+ "icon": "minecraft:ender_eye",
+ "category": "patchouli:mundo",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.velo.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.velo.1"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.velo.2"
+  }
+ ]
+}

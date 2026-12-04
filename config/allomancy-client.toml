@@ -1,0 +1,12 @@
+[graphics]
+	#Maximum iron/steel sight distance. Can have an impact on performance
+	# Default: 15
+	# Range: 3 ~ 30
+	max_metal_distance = 15
+	#Animate the selection wheel
+	animate_selection = true
+	#Enable the metal vial HUD
+	overlay_enabled = true
+	#Metal vial HUD position
+	#Allowed Values: TOP_RIGHT, BOTTOM_RIGHT, TOP_LEFT, BOTTOM_LEFT
+	overlay_position = "TOP_LEFT"

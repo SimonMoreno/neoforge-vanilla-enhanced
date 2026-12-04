@@ -1,0 +1,195 @@
+{
+ "type": "neoforge:add_table",
+ "table": "nve:tratados/t2_mixto",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "apotheosis:chests/chest_valuable"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "apotheosis:chests/spawner_brutal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "apotheosis:chests/spawner_swarm"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "cataclysm:chests/abandoned"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "cataclysm:chests/amethyst_nest_chest"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/bathhouse/bathhouse_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/ceryneian_hind/ceryneian_hind_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mechanical_nest/mechanical_nest_equipment"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mechanical_nest/mechanical_nest_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mechanical_nest/mechanical_nest_supply"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/merchant_campsite/merchant_campsite_map"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/merchant_campsite/merchant_campsite_supply"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/merchant_campsite/merchant_campsite_tent"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mines_treasure_big"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mines_treasure_medium"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mines_treasure_small"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mining_complex/mining_complex_dripstone_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mining_complex/mining_complex_facility_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mining_complex/mining_complex_lush_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mining_complex/mining_complex_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mining_system/mining_system_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/thornborn_towers/thornborn_towers_rooms"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_rooms"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/typhon/typhon_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "irons_spellbooks:chests/generic_magic_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "medieval_buildings:chests/tower"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/buried_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/desert_pyramid"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/shipwreck_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/simple_dungeon"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/dragon_arena/mid"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/houses"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/large_arena/common"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/intact"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/intact_base"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/intact_uncommon"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/ravaged"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/ravaged_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/ruined"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/small_arena/gold_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/small_arena/mid"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/small_arena/rare"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/uncommon"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "nve.book.noche",
+ "icon": "minecraft:wither_skeleton_skull",
+ "category": "patchouli:mundo",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.noche.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.noche.1"
+  }
+ ]
+}

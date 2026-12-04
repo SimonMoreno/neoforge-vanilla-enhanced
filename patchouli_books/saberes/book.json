@@ -1,0 +1,9 @@
+{
+ "name": "nve.book.name",
+ "landing_text": "nve.book.landing",
+ "i18n": true,
+ "version": 1,
+ "model": "patchouli:book_brown",
+ "show_progress": false,
+ "creative_tab": "minecraft:tools_and_utilities"
+}

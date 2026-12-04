@@ -20,4 +20,11 @@ Los jars y los zips **nunca** se commitean (licencias); `.gitignore` ya los excl
 - Python con `-I`; las descargas van a carpetas temporales, no a `mods/` directo.
 - Balance y progresión: `docs/BALANCE.md`. El datapack global vive en `config/paxi/` (Paxi lo carga en todos los mundos);
   se regenera con `python -I scripts/build_balance_pack.py`. Los tiers de Apotheosis usan tags `nve:*_bosses`.
+- Saberes (`docs/MUNDO.md`): `kubejs/` + `patchouli_books/saberes` se regeneran con `python -I scripts/build_lore.py`
+  (textos en `scripts/lore_book.json`); si se agregan mods con cofres, volver a correrlo. Gotchas de KubeJS/Rhino:
+  `e.cancel()` sale del handler (ponerlo al final); `player.level` es propiedad; sobrecargas ambiguas con
+  `Clase['metodo(java.lang.String)'](...)`; no hay `getClass()`; un `const`/`let` dentro de un `try` en un handler
+  tira "redeclaration" (mover la lógica a una función). Un error en un script de cliente puede cerrar el juego:
+  todo handler nativo va en try/catch. Patchouli: los libros externos van en `patchouli_books/<id>` con el contenido
+  ahí mismo (no `use_resource_pack`), id `patchouli:<id>`, y solo se registran al iniciar.
 - `config/sparsestructures.json5`: no volver a un spread global alto; los jefes ya tienen distancias grandes en sus mods.

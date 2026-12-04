@@ -40,3 +40,10 @@ realms_persistence.json
 *.log.gz
 config/.idea/
 config/**/*.bak
+
+# --- KubeJS / Recruits: estado local ---
+recruits/
+kubejs/README.txt
+kubejs/exported/
+kubejs/probe/
+kubejs/config/web_server.json

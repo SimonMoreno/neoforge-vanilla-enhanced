@@ -1,0 +1,91 @@
+{
+ "type": "neoforge:add_table",
+ "table": "nve:tratados/t3_mixto",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "cataclysm:chests/abandoned_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "cataclysm:chests/acropolis_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "cataclysm:chests/desert_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/keep_kayra/keep_kayra_garden_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/keep_kayra/keep_kayra_garden_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/keep_kayra/keep_kayra_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/keep_kayra/keep_kayra_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_elite"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_gardens"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_rooms"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_supply"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_towers"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/trial_chambers/reward"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/trial_chambers/reward_ominous"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/dragon_arena/epic"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/large_arena/treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/intact_gold_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mns:chests/mega_fortress/intact_treasure"
+    }
+   ]
+  }
+ ]
+}

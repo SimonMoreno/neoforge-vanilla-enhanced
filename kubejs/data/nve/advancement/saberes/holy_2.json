@@ -1,0 +1,20 @@
+{
+ "parent": "nve:saberes/holy_1",
+ "display": {
+  "icon": {
+   "id": "nve:tratado_holy_2"
+  },
+  "title": {
+   "translate": "advancements.nve.holy_2.title"
+  },
+  "description": {
+   "translate": "advancements.nve.holy_2.description"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "rank": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

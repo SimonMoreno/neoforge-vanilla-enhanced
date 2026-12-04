@@ -1,6 +1,6 @@
 # Lista de mods
 
-Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
+Generado con `python -I scripts/modmeta.py mods out.json`. 264 jars.
 
 | modId | versión | loader | archivo |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | advancementplaques | 1.6.8 | neo | `AdvancementPlaques-1.21.1-neoforge-1.6.8.jar` |
 | aether | 1.5.10 | neo | `aether-1.21.1-1.5.10-neoforge.jar` |
 | aiimprovements | 0.5.3 | neo | `AI-Improvements-1.21-0.5.3.jar` |
+| allomancy | 5.1.0 | neo | `allomancy-5.1.0.jar` |
 | alltheleaks | 1.1.7+1.21.1-neoforge | neo | `alltheleaks-1.1.7+1.21.1-neoforge.jar` |
 | alternate_current | 1.9.0 | neo | `alternate_current-mc1.21-1.9.0.jar` |
 | ambientsounds | 6.3.4 | neo | `AmbientSounds_NEOFORGE_v6.3.4_mc1.21.1.jar` |
@@ -52,7 +53,9 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | chunky | 1.4.23 | neo | `Chunky-NeoForge-1.4.23.jar` |
 | cloth_config | 15.0.140 | neo | `cloth-config-15.0.140-neoforge.jar` |
 | clumps | 19.0.0.1 | neo | `Clumps-neoforge-1.21.1-19.0.0.1.jar` |
+| cold_sweat | 2.4.5 | neo | `ColdSweat-2.4.5.jar` |
 | collective | 8.88 | neo | `collective-1.21.1-8.88.jar` |
+| comforts | 9.0.5+1.21.1 | neo | `comforts-neoforge-9.0.5+1.21.1.jar` |
 | configured | 2.6.3 | neo | `configured-neoforge-1.21.1-2.6.3.jar` |
 | connectivity | 7.6 | neo | `connectivity-1.21.1-7.6.jar` |
 | ? | ? | none | `connector-2.0.0-beta.14+1.21.1-full.jar` |
@@ -138,6 +141,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | konkrete | 1.9.9 | neo | `konkrete_neoforge_1.9.9_MC_1.21.jar` |
 | ? | ? | none | `kotlinforforge-5.11.0-all.jar` |
 | krypton_fnp | 0.2.28.1-1.21.1 | neo | `krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar` |
+| kubejs | 2101.7.2-build.381 | neo | `kubejs-neoforge-2101.7.2-build.381.jar` |
 | cataclysm | 3.33 | neo | `L_Ender's Cataclysm 1.21.1-3.33.jar` |
 | lilis_lucky_lures | 1.1.3 | neo | `letsdo-lilis_lucky_lures-neoforge-1.1.3.jar` |
 | lionfishapi | 3.1 | neo | `lionfishapi-3.1.jar` |
@@ -149,6 +153,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | medieval_buildings | 1.1.1 | neo | `medieval_buildings-1.21.1-1.1.1-neoforge.jar` |
 | miningspeedtooltips | 1.0.0 | neo | `miningspeedtooltips-neoforge-1.0.0-1.21.1.jar` |
 | modernfix | 5.28.0+mc1.21.1 | neo | `modernfix-neoforge-5.28.0+mc1.21.1.jar` |
+| modonomicon | 1.123.2 | neo | `modonomicon-1.21.1-neoforge-1.123.2.jar` |
 | monolib | 2.1.0 | neo | `monolib-neoforge-1.21.1-2.1.0.jar` |
 | mes | 2.1.1 | neo | `MoogsEndStructures-universal-1.21-2.1.1.jar` |
 | mmv | 2.2.0 | neo | `MoogsMissingVillages-universal-1.21-2.2.0.jar` |
@@ -162,6 +167,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | nerb | 0.6.2+1.21.1 | neo | `nerb-neoforge-0.6.2+1.21.1.jar` |
 | new_slab_variants | 3.0.1 | neo | `new_slab_variants-merged-1.21.1-3.0.1.jar` |
 | noisium | 2.7.0+mc1.21-1.21.1 | neo | `noisium-neoforge-2.7.0+mc1.21-1.21.1.jar` |
+| occultism | 1.227.0 | neo | `occultism-1.21.1-neoforge-1.227.0.jar` |
 | oceansdelight | 1.0.3 | neo | `oceansdelight-neoforge-1.0.3-1.21.jar` |
 | octolib | 0.6.3.3 | neo | `OctoLib-NEOFORGE-0.6.3.3+1.21.jar` |
 | ohthetreesyoullgrow | 5.3.6 | neo | `Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar` |
@@ -182,12 +188,14 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | puzzleslib | 21.1.66 | neo | `puzzleslib-v21.1.66-mc1.21.1+neoforge.jar` |
 | quickstack | 1.0.2 | neo | `quickstack-1.21.1-neoforge-1.0.3.jar` |
 | reanimal | 0.6.0 | neo | `reanimal-0.6.0.jar` |
+| recruits | 1.15.2 | neo | `recruits-1.21.1-1.15.2.jar` |
 | redirected | 1.0.0 | neo | `redirected-neoforge-1.0.0-1.21.1.jar` |
 | reeses_sodium_options | 1.8.3+mc1.21.4 | neo | `reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar` |
 | resourcefulconfig | 3.0.11 | neo | `resourcefulconfig-neoforge-1.21-3.0.11.jar` |
 | resourcefullib | 3.0.12 | neo | `resourcefullib-neoforge-1.21-3.0.12.jar` |
 | resourcepackoverrides | 21.1.0 | neo | `ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar` |
 | responsiveshields | 2.4 | neo | `responsiveshields-2.4-neoforge-mc1.21.x.jar` |
+| rhino | 2101.2.7-build.85 | neo | `rhino-2101.2.7-build.85.jar` |
 | rightclickandmilk | 1.0.3 | neo | `rightclickandmilk-1.21.1-1.0.3.jar` |
 | rightclickharvest | 4.7.2+1.21.1 | neo | `rightclickharvest-neoforge-4.7.2-1.21.1.jar` |
 | saturn | 0.1.5 | neo | `saturn-mc1.21.1-0.1.5.jar` |
@@ -195,11 +203,15 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | scalablelux | 0.1.0.1+neoforge.1cb1e91 | neo | `ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar` |
 | scuba_dive_gear | 1.0.0 | neo | `scuba_dive_gear-1.0.0-neoforge-1.21.1.jar` |
 | searchables | 1.0.2 | neo | `Searchables-neoforge-1.21.1-1.0.2.jar` |
+| sereneseasons | 10.1.0.9 | neo | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` |
 | servercore | 1.5.19+1.21.1 | neo | `servercore-neoforge-1.5.19+1.21.1.jar` |
 | shieldexp | 1.4.3 | neo | `shieldexp-neoforge-1.21.1-1.4.3.jar` |
 | shouldersurfing | 1.21.1-5.3.1 | neo | `ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar` |
 | simplemagnets | 1.1.12+c | neo | `simplemagnets-1.1.12c-neoforge-mc1.21.jar` |
+| simplyswords | 1.70.2-1.21.1 | neo | `simplyswords-neoforge-1.70.2-1.21.1.jar` |
+| simplytooltips | 0.1.5 | neo | `SimplyTooltips-neoforge-0.1.5.jar` |
 | skinlayers3d | 1.11.4 | neo | `skinlayers3d-neoforge-1.11.4-mc1.21.1.jar` |
+| smartbrainlib | 1.16.11 | neo | `SmartBrainLib-neoforge-1.21.1-1.16.11.jar` |
 | sodium_extra | 0.6.0+mc1.21.1 | neo | `sodium-extra-neoforge-0.6.0+mc1.21.1.jar` |
 | sodium | 0.6.13+mc1.21.1 | neo | `sodium-neoforge-0.6.13+mc1.21.1.jar` |
 | sodiumdynamiclights | 1.0.9 | neo | `sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar` |
@@ -234,6 +246,7 @@ Generado con `python -I scripts/modmeta.py mods out.json`. 251 jars.
 | vanilladelight | 1.21.1-1.0.5 | neo | `vanilladelight-1.21.1-1.0.5.jar` |
 | variantsandventures | 1.0.30 | neo | `variantsandventures-neoforge-1.0.30+mc1.21.1.jar` |
 | veinmining | 5.0.0-beta.2+1.21 | neo | `veinmining-neoforge-5.0.0-beta.2+1.21.jar` |
+| villagernames | 9.0 | neo | `villagernames-1.21.1-9.0.jar` |
 | visuality | 3.0.0 | neo | `visuality-forge-3.0.0.jar` |
 | visualworkbench | 21.1.2 | neo | `VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar` |
 | watut | 1.21.0-1.2.7 | neo | `watut-neoforge-1.21.0-1.2.7.jar` |

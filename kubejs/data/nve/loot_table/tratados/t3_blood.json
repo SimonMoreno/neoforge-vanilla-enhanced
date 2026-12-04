@@ -1,0 +1,103 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_fire_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ice_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_lightning_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_holy_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ender_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_blood_3",
+     "weight": 9
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_evocation_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_nature_3",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 304
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_fire_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ice_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_lightning_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_holy_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_ender_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_blood_2",
+     "weight": 9
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_evocation_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nve:tratado_nature_2",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 91
+    }
+   ]
+  }
+ ]
+}

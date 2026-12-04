@@ -1,0 +1,20 @@
+{
+ "name": "nve.book.alomancia",
+ "icon": "minecraft:iron_nugget",
+ "category": "patchouli:mundo",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.alomancia.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.alomancia.1"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.alomancia.2"
+  }
+ ]
+}

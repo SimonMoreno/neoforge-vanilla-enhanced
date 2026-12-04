@@ -65,6 +65,9 @@
   "ftbquests": {
     "barrier": true
   },
+  "allomancy": {
+    "waila_bronze": true
+  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
@@ -78,6 +81,10 @@
   },
   "apotheosis": {
     "adventure": true
+  },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
   },
   "balm": {
     "jade": true

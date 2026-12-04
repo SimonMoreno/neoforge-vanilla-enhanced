@@ -1,0 +1,20 @@
+{
+ "parent": "nve:saberes/ender_1",
+ "display": {
+  "icon": {
+   "id": "nve:tratado_ender_2"
+  },
+  "title": {
+   "translate": "advancements.nve.ender_2.title"
+  },
+  "description": {
+   "translate": "advancements.nve.ender_2.description"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "rank": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

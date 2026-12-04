@@ -1,0 +1,6 @@
+#Settings for the gameplay elements of the mod
+[gameplay]
+	#Spawn players as a random Misting
+	random_mistings = true
+	#Decides whether your spawn metal is based off your UUID (this will cause it to be consistent across worlds)
+	respect_player_UUID = false

@@ -20,7 +20,16 @@ los sistemas de magia con reglas de Brandon Sanderson y la fantasía oscura de *
 | **Dimensiones** | Twilight Forest (cadena de jefes guiada) y The Aether |
 | **Noches peligrosas** | Enhanced Celestials (lunas de sangre y de cosecha) + Born in Chaos |
 | **Vida y pueblos** | Farmer's Delight y addons, Spice of Life: Carrot, pesca (Aquaculture, Stardew Fishing), Guard Villagers, Waystones, Easy NPC |
+| **Mundo vivo** (0.4) | Serene Seasons, Cold Sweat, Comforts, Recruits (mercenarios y bandidos), Villager Names, Simply Swords |
 | **Calidad de vida** | JEI, Jade, Xaero's, Sophisticated Backpacks/Storage, Traveler's Toolbelt, Corpse, Ping Wheel |
+
+## Magia con reglas: Saberes
+
+La magia no sube con el nivel. Cada escuela de Iron's tiene cinco rangos (Principiante → Rey) que se ganan
+**leyendo tratados** encontrados en el mundo o enseñados por los jefes y **practicando**; el rango limita qué tan
+fuerte sale un hechizo lanzado desde un libro. Conocer a un enemigo (bestiario) también te hace mejor contra él.
+Junto a las Artes hay otras dos fuentes de poder con sus propias reglas: los metales (Allomancy) y el Velo (Occultism).
+Comando `/saber`; el libro *Lore of the World* lo explica dentro del juego. Diseño completo en [`docs/MUNDO.md`](docs/MUNDO.md).
 
 ## Ruta sugerida (no obligatoria)
 
@@ -41,7 +50,8 @@ Las quests de FTB Quests (`config/ftbquests`) son el lugar donde formalizar esta
 3. Shader: *Complementary Reimagined r5.10.1*. Euphoria Patcher genera la variante parcheada al iniciar.
 4. Con los resourcepacks en su lugar, generar el arreglo de mobs: `python -I scripts/build_mob_fix.py`
    (crea `resourcepacks/NVE Mob Fix.zip`; ver más abajo).
-5. **Usar un mundo nuevo**: el worldgen y las estructuras cambiaron.
+5. Los tratados, textos y el libro ya están en el repo; si se cambian, `python -I scripts/build_lore.py`.
+6. **Usar un mundo nuevo**: el worldgen y las estructuras cambiaron.
 
 ## Orden de resourcepacks (de abajo hacia arriba)
 
@@ -74,7 +84,9 @@ config/            configs de los mods (fuente de verdad)
 options.txt        teclas, orden de resourcepacks, video
 docs/              MODS.md, AUDIT.md, BALANCE.md, KEYBINDS.md, CHANGELOG.md
 config/paxi/       datapack y resourcepack globales del pack (progresión, lunas, textos)
-scripts/           herramientas de auditoría (Python 3.11+, sin dependencias externas)
+scripts/           herramientas de auditoría y generadores (Python 3.11+, sin dependencias externas)
+kubejs/            Saberes: scripts y recursos generados por scripts/build_lore.py
+patchouli_books/   libro Lore of the World (generado)
 ```
 
 Ver [`docs/AUDIT.md`](docs/AUDIT.md) para el razonamiento de cada cambio.

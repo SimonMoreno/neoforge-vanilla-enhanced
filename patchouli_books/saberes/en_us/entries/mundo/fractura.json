@@ -1,0 +1,20 @@
+{
+ "name": "nve.book.fractura",
+ "icon": "minecraft:amethyst_shard",
+ "category": "patchouli:mundo",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.fractura.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.fractura.1"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.fractura.2"
+  }
+ ]
+}

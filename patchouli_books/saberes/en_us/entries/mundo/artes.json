@@ -1,0 +1,24 @@
+{
+ "name": "nve.book.artes",
+ "icon": "nve:tratado_fire_1",
+ "category": "patchouli:mundo",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.artes.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.artes.1"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.artes.2"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.artes.3"
+  }
+ ]
+}

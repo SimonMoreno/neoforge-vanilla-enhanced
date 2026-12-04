@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.4.0] - 2026-12-04: mundo vivo y Saberes
+- **Saberes** (KubeJS): la magia de Iron's se comprende, no se sube de nivel. Cinco rangos por escuela
+  (Principiante → Rey) que se ganan leyendo tratados y practicando; el rango limita el nivel de los hechizos
+  lanzados desde libro o espada imbuida. Los pergaminos los recita cualquiera y enseñan el doble.
+- 32 tratados (8 escuelas × 4 rangos) en 253 tablas de cofres según el lugar y su temática; los jefes enseñan su
+  escuela (Avanzado, Santo, Rey) y los magos errantes la básica.
+- Bestiario: conocer a una especie (10/40/120 muertes) da ±5 % por nivel contra ella. Comando `/saber`.
+- Libro *Lore of the World* (Patchouli, inglés y español) y árbol de logros por escuela. Diseño en `docs/MUNDO.md`.
+- Nuevos mods: KubeJS 2101.7.2 (+ Rhino), Allomancy 5.1.0, Occultism 1.227.0 (+ Modonomicon, SmartBrainLib),
+  Serene Seasons 10.1.0.9, Cold Sweat 2.4.5, Comforts 9.0.5, Recruits 1.15.2, Villager Names 9.0,
+  Simply Swords 1.70.2 (+ Simply Tooltips). 264 jars.
+- Allomancy: un metal al nacer; Lerasium solo en cámaras de tesoro. Estaciones de 18 días; Cold Sweat con un día
+  de gracia y temperatura más lenta; Recruits con topes de 24 reclutas y sin reemplazar a los gólems.
+- Teclas nuevas sin conflictos: Allomancy en Bloq Mayús, órdenes de Recruits en P (ver `docs/KEYBINDS.md`).
+- Se ocultan el aviso de Enhanced Celestials 2 al entrar al mundo y el mensaje de bienvenida de Terralith.
+
 ## [0.3.1] - 2026-12-03: texturas de mobs
 - Nuevo `scripts/build_mob_fix.py`: genera *NVE Mob Fix* (va entre mobs-refreshed-fa y Freshly Modded) con el par
   modelo + textura de Excalibur/Fresh Animations para esqueleto, stray, esqueleto wither, ghast, enderman, endermite,

@@ -1,0 +1,75 @@
+{
+ "type": "neoforge:add_table",
+ "table": "nve:tratados/t1_mixto",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "ati_structures:chests/armory"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betteroceanmonuments:chests/upper_side_chamber"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "irons_spellbooks:chests/sewer_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "medieval_buildings:chests/medium_shack_house"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "medieval_buildings:chests/ship_chests"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "medieval_buildings:chests/tiny_shack"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "medieval_buildings:chests/town_inside"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "medieval_buildings:chests/town_outside_chests"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/abandoned_mineshaft"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/shipwreck_map"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/underwater_ruin_big"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/village/village_desert_house"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/village/village_plains_house"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/village/village_savanna_house"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/village/village_taiga_house"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "minecraft:chests/village/village_weaponsmith"
+    }
+   ]
+  }
+ ]
+}

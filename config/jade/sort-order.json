@@ -1,4 +1,5 @@
 {
+  "allomancy:waila_bronze": null,
   "apotheosis:adventure": null,
   "apothic_enchanting:ench": null,
   "apothic_enchanting:raven_stats": null,
@@ -72,6 +73,8 @@
   "minecraft:villager_profession": null,
   "minecraft:waxed": null,
   "minecraft:zombie_villager": null,
+  "occultism:foliot": null,
+  "occultism:sacrificial": null,
   "toms_storage:inventory_config": null,
   "toms_storage:inventory_connector": null,
   "toms_storage:inventory_hopper": null,

@@ -1,0 +1,27 @@
+{
+ "type": "neoforge:add_table",
+ "table": "nve:tratados/t3_mixto_lib",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "apotheosis:chests/tome_tower"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/keep_kayra/keep_kayra_library_normal"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/keep_kayra/keep_kayra_library_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_library"
+    }
+   ]
+  }
+ ]
+}

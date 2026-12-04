@@ -47,6 +47,12 @@ En 0.3.0: Paxi (datapacks globales desde `config/paxi`) y Apotheosis Balance Con
 Descartados tras verificarlos: **IDAS** (declara Create, Quark y Supplementaries como obligatorios), **Deeper and Darker**
 y **Bosses of Mass Destruction** (no tienen build de NeoForge 1.21.1).
 
+En 0.4.0 (mundo vivo, ver `docs/MUNDO.md`): KubeJS + Rhino, Allomancy, Occultism (+ Modonomicon, SmartBrainLib),
+Serene Seasons, Cold Sweat, Comforts, Recruits, Villager Names, Simply Swords (+ Simply Tooltips).
+Descartados: **Supplementaries** y **Amendments** (declaran incompatibilidad con Sodium < 0.8.12 y Farmer's Delight < 1.3,
+que están fijados), **Epic Fight** (reemplaza el combate de Better Combat) y **Malum** (se superpone con Occultism).
+Cold Sweat registra 10 errores `Error parsing config` por biomas de Biomes O' Plenty que ya no existen: son inofensivos.
+
 ## Versiones fijadas a propósito
 
 | Mod | Se queda en | Por qué |

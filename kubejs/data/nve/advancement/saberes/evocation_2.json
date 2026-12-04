@@ -1,0 +1,20 @@
+{
+ "parent": "nve:saberes/evocation_1",
+ "display": {
+  "icon": {
+   "id": "nve:tratado_evocation_2"
+  },
+  "title": {
+   "translate": "advancements.nve.evocation_2.title"
+  },
+  "description": {
+   "translate": "advancements.nve.evocation_2.description"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "rank": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

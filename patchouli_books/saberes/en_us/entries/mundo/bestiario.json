@@ -1,0 +1,16 @@
+{
+ "name": "nve.book.bestiario",
+ "icon": "minecraft:bone",
+ "category": "patchouli:mundo",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.bestiario.0"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "nve.book.bestiario.1"
+  }
+ ]
+}

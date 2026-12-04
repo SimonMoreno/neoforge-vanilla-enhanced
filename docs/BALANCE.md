@@ -46,6 +46,18 @@ al equipo de Apotheosis sin tocarles la vida.
 Con Born in Chaos y Mowzie's, ×4,5 en el tope de monstruos tiraba los FPS y llenaba el mundo de entidades.
 Ahora es más raro, se nota igual y paga mejor.
 
+## Magia, clima y estaciones (0.4)
+
+| Ajuste | Valor | Por qué |
+|---|---|---|
+| Saberes: práctica por rango | 15 / 60 / 200 / 500 lanzamientos | Intermedio en la primera tarde; Rey es una vida de mago, no un fin de semana. Pergamino x2 para que practicar escuelas nuevas no dependa de tener el libro. |
+| Saberes: tratados en cofres | 10 % comunes, 12–15 % mazmorras, 5 % Santo en cámaras | Uno cada pocas estructuras: buscarlos es explorar, no farmear. Rey solo de jefes. |
+| Bestiario | +5 %/−5 % por nivel (10/40/120 muertes) | Premia especializarse contra una especie sin inflar el daño global (tope ±15 %). |
+| Lerasium (Allomancy) | 1 en 12, solo cámaras de tesoro | El metal que despierta todos los poderes debe ser una historia, no una compra. |
+| Serene Seasons | subestación de 6 días | Año de 72 días: las estaciones se notan sin que el invierno dure una semana real. |
+| Cold Sweat | 1 día de gracia, velocidad 85 % | Tiempo para armar base antes de que el clima importe; viajar sin preparar sigue castigando. |
+| Recruits | 24 reclutas por jugador, 80 por facción | Una compañía, no un ejército: rendimiento y equilibrio. Patrullas de illagers apagadas (ya hay Born in Chaos y lunas). |
+
 ## Generación de mundo
 
 **Biomas.** Hay cuatro mods de biomas (Terralith, Biomes O' Plenty, Regions Unexplored, BWG). Con los pesos de

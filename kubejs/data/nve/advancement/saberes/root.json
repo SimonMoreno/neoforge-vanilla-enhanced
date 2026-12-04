@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "nve:tratado_holy_1"
+  },
+  "title": {
+   "translate": "advancements.nve.root.title"
+  },
+  "description": {
+   "translate": "advancements.nve.root.description"
+  },
+  "background": "minecraft:textures/block/bookshelf.png",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "tick": {
+   "trigger": "minecraft:tick"
+  }
+ }
+}

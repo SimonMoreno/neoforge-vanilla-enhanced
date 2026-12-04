@@ -1,0 +1,23 @@
+{
+ "type": "neoforge:add_table",
+ "table": "nve:tratados/t3_blood",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/pharaoh_hidden"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "betterdeserttemples:chests/tomb_pharaoh"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "irons_spellbooks:chests/catacombs/dead_king_vault"
+    }
+   ]
+  }
+ ]
+}

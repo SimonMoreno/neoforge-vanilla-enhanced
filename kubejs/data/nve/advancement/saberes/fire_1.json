@@ -1,0 +1,20 @@
+{
+ "parent": "nve:saberes/root",
+ "display": {
+  "icon": {
+   "id": "nve:tratado_fire_1"
+  },
+  "title": {
+   "translate": "advancements.nve.fire_1.title"
+  },
+  "description": {
+   "translate": "advancements.nve.fire_1.description"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "rank": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}
